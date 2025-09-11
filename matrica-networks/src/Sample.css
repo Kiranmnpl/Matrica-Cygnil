@@ -1,0 +1,3294 @@
+Reset * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a1a;
+}
+
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: #1a1a1a;
+  color: #f2f5f7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.logo img {
+  width: 140px;
+  height: 35px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  width: 30%;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f2f5f7;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+  transition: color 0.3s ease;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-icon {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact-btn {
+  height: 40px;
+  width: 120px;
+  background-color: #b6fdff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  /* transition: background 0.3s ease; */
+  color: #111;
+  font-weight: 500;
+}
+
+.contact-btn:hover {
+  background-color: #95e8f0;
+}
+
+.contact-btn:active {
+  transform: scale(0.95); /* slightly shrink */
+  background-color: #95e8f0; /* deeper shade */
+}
+
+.hero-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading1 {
+  font-size: 48px;
+  color: #fff;
+  font-weight: 400;
+  font-family: "Montserrat", sans-serif;
+  margin-top: 60px;
+}
+.heading2 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  padding: 12px;
+  background: linear-gradient(90deg, #091968 0%, #405be6 100%);
+}
+.sub-text {
+  color: #f2f5f7;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 24px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.hero-btn-ctnr {
+  display: flex;
+  gap: 40px;
+}
+.hero-btn1,
+.hero-btn2 {
+  height: 40px;
+  width: 120px;
+  font-size: 16px;
+  font-family: "IBM Plex sans", sans-serif;
+  font-weight: 400;
+  background-color: #b6fdff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+}
+
+.hero-btn2 {
+  color: #b6fdff;
+  background-color: #1a1a1a;
+  border: 1px solid #b6fdff;
+}
+
+.services-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.services-left {
+  /* flex-direction: column; */
+  width: 50%;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  gap: 12px;
+  margin: 40px 0;
+  color: #aafcff; /* same light cyan as in your navbar */
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #b6fdff; /* cyan border line */
+  /* opacity: 0.7; */
+}
+.services-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+  margin-bottom: 20px;
+}
+.services-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+.services-right {
+  height: 400px;
+  width: 500px;
+  border-radius: 20px;
+  margin-top: 30px;
+  background-color: #d9d9d9;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 740px;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.carousel-item {
+  width: 160px;
+  height: 150px;
+  background: #d9d9d9;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.carousel-image {
+  /* height: 100px;
+  width: 100px; */
+  object-fit: cover;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #d9d9d9;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  /* padding: 8px; */
+  /* z-index: 1; */
+}
+
+.arrow.left {
+  left: 20px;
+}
+
+.arrow.right {
+  right: 20px;
+}
+
+/* Dots */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #00aaff;
+}
+
+.display-card {
+  height: 200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+}
+.display-container {
+  width: 78%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.display-image {
+  height: 140px;
+  width: 220px;
+  border-radius: 20px;
+  background-color: #d9d9d9;
+}
+
+.product-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 80px 0px;
+}
+.product-left {
+  /* flex-direction: column; */
+  width: 50%;
+}
+
+.product-btn {
+  border: none;
+  color: #1a1a1a;
+  border-radius: 8px;
+  width: 120px;
+  height: 40px;
+  margin-top: 80px;
+  background-color: #b6fdff;
+  font-family: "IBM Plex sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.product-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+  margin-bottom: 30px;
+}
+.product-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+.product-right {
+  height: 400px;
+  width: 500px;
+  border-radius: 20px;
+  margin-top: 30px;
+  background-color: #d9d9d9;
+}
+
+.product1-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 80px 0px;
+}
+.product1-right {
+  /* flex-direction: column; */
+  width: 50%;
+}
+
+.product1-btn {
+  border: none;
+  color: #1a1a1a;
+  border-radius: 8px;
+  width: 120px;
+  height: 40px;
+  margin-top: 80px;
+  background-color: #b6fdff;
+  font-family: "IBM Plex sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.product1-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+  margin-bottom: 30px;
+}
+.product1-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+.product1-left {
+  height: 400px;
+  width: 500px;
+  border-radius: 20px;
+  margin-top: 30px;
+  background-color: #d9d9d9;
+}
+
+.why-choose-us {
+  height: 250px;
+  width: 100%;
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.wcu-title {
+  font-size: 36px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+  /* text-align: center;
+   */
+}
+
+.wcu-content {
+  font-size: 24px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+  text-align: center;
+  width: 30%;
+}
+
+.git-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px;
+}
+.git-left {
+  /* flex-direction: column; */
+  width: 50%;
+}
+
+.git-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  gap: 12px;
+  margin: 40px 0;
+  color: #aafcff; /* same light cyan as in your navbar */
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.git-title::before,
+.git-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #b6fdff; /* cyan border line */
+  /* opacity: 0.7; */
+}
+.git-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  /* color: #f2f5f7; */
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff 0%, #405be6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+.git-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+.git-info {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.git-info-ctnr {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.info-logo {
+  background-color: #d9d9d9;
+  padding: 8px;
+  height: 42px;
+  width: 42px;
+  border-radius: 4px;
+}
+
+.info-address {
+  font-size: 17px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #f2f5f7;
+  /* width: 70%; */
+}
+
+.git-right {
+  height: 500px;
+  width: 620px;
+  border-radius: 20px;
+  margin-top: 80px;
+  background-color: #636363;
+  border: 1px solid #f2f5f7;
+  padding: 40px;
+}
+
+.form-tag {
+  font-size: 32px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 columns */
+  gap: 40px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 12px;
+  height: 45px;
+  width: 222px;
+  border-radius: 4px;
+  border: none;
+  background: #d9d9d9;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "IBM Plex sans", sans-serif;
+  color: #7e7c7c;
+}
+
+.contact-form textarea {
+  /* grid-column: span 1; */
+  min-height: 120px;
+  resize: none;
+}
+
+.contact-form select {
+  /* appearance: none; */
+  cursor: pointer;
+}
+
+/* Button styling */
+.submit-btn {
+  /* grid-column: span 2; full width */
+  /* padding: 10px; */
+  height: 40px;
+  width: 120px;
+  margin-top: -80px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "IBM Plex Sans", sans-serif;
+  background-color: #b6fdff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  border: 1px solid #fff;
+}
+
+.team-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px;
+  flex-direction: column;
+}
+
+.team-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  gap: 12px;
+  margin: 40px 0;
+  color: #aafcff; /* same light cyan as in your navbar */
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.team-title::before,
+.team-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #b6fdff; /* cyan border line */
+  /* opacity: 0.7; */
+}
+.team-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff 0%, #405be6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  width: 70%;
+  text-align: center;
+}
+
+.team-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 740px;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.team-carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.team-carousel-item {
+  /* background: #d9d9d9; */
+  border-radius: 20px;
+  text-align: center;
+  font-size: 24px;
+  text-align: center;
+  font-family: "IBM Plex Sans", sans-serif;
+  color: #fff;
+}
+
+/* Grey image box */
+.team-img-box {
+  width: 180px;
+  height: 160px;
+  /* background: #d9d9d9; */
+  border-radius: 20px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-img {
+  width: 100%;
+  height: 150px;
+  border: 2px solid red;
+  /* border-radius: 12px; */
+  /* background: #d9d9d9;  */
+  /* object-fit: cover; */
+  /* margin-bottom: 10px; */
+}
+
+.team-role {
+  font-size: 16px;
+  width: 170px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #f2f5f7;
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.team-dot-symbol {
+  color: #b6fdff;
+  font-size: 20px;
+}
+
+.team-name {
+  font-size: 24px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  margin: 0;
+  text-align: center;
+}
+
+.team-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #d9d9d9;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  /* padding: 8px; */
+  /* z-index: 1; */
+}
+
+.team-arrow.left {
+  left: -220px;
+}
+
+.team-arrow.right {
+  right: -220px;
+}
+
+/* Dots */
+.team-carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.team-dot {
+  height: 10px;
+  width: 10px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.team-dot.active {
+  background-color: #b6fdff;
+}
+
+.service {
+  height: 140px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+}
+
+.service1 {
+  color: #ffffff;
+  font-size: 36px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.footer {
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+  width: 100%;
+  height: 575px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  /* gap: 40px; */
+  width: 78%;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 50%;
+  margin-top: 60px;
+}
+
+.footer-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.footer-icon {
+  font-size: 36px;
+  color: #f2f5f7;
+}
+
+.footer-col h4 {
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.footer-col p {
+  font-size: 20px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.footer-links {
+  width: 15%;
+  height: 100%;
+
+  border-left: 1px solid #f2f5f7;
+  border-right: 1px solid #f2f5f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-links h4 {
+  margin-top: 60px;
+
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-newsletter h4 {
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 15px;
+  margin-top: 60px;
+}
+.footer-newsletter {
+  height: 100%;
+  width: 15%;
+  margin-left: 60px;
+}
+.footer-newsletter p {
+  margin-bottom: 35px;
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.newsletter-form {
+  display: flex;
+  margin-bottom: 10px;
+  background-color: #d9d9d9;
+  height: 42px;
+  width: 214px;
+  border: none;
+  border-radius: 8px;
+}
+
+.newsletter-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  /* font-size: 18px; */
+  color: #1a1a1a;
+  background-color: #d9d9d9;
+}
+
+.newsletter-form button {
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+  border: none;
+  margin: 3px;
+  padding: 10px;
+  border-radius: 8px;
+  color: #f2f5f7;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.newsletter-form button:hover {
+  opacity: 0.9;
+}
+.custom-checkbox {
+  appearance: none; /* Remove default checkbox */
+  -webkit-appearance: none; /* Safari support */
+  background: transparent; /* No background */
+  border: 2px solid white; /* White border */
+  width: 20px;
+  height: 16px;
+  cursor: pointer;
+  /* position: relative; */
+}
+
+/* Add checkmark on checked */
+.custom-checkbox:checked::after {
+  content: "✔";
+  color: #f2f5f7;
+  font-size: 14px;
+  position: absolute;
+  /* top: 0;
+  left: 2px; */
+}
+
+.newsletter-privacy {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.follow {
+  margin-top: 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-top: 40px;
+  /* padding-top: 15px; */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+/*
+// import React, { useEffect, useState, useRef, useCallback } from "react";
+// import "./Landingpage.css";
+// import Logo from "./assets/logo.png";
+// import suyog from "./assets/team/suyog.png";
+// import krishna from "./assets/team/krishna.png";
+// import kiran from "./assets/team/kiran.jpg";
+// import suraj from "./assets/team/suraj.png";
+// import ramanand from "./assets/team/ramanand.png";
+// import harshitha from "./assets/team/harshitha.png";
+// import shradda from "./assets/team/shradda.png";
+// import pushpa from "./assets/team/pushpa.png";
+// import sunilkumar from "./assets/team/sunil.png";
+// import karthik from "./assets/team/karthik.jpg";
+
+// import {
+//   FaChevronLeft,
+//   FaChevronRight,
+//   FaSearch,
+//   FaArrowRight,
+//   FaTimes,
+//   FaBars,
+// } from "react-icons/fa";
+// import { CiMail } from "react-icons/ci";
+// import { MdOutlineCall, MdAlarmOn, MdOutlinePersonPin } from "react-icons/md";
+// import { GoLocation } from "react-icons/go";
+
+// const team = [
+//   { id: 1, name: "Pushpa L", role: "Director", img: pushpa },
+//   { id: 2, name: "Sunil Kumar", role: "Director", img: sunilkumar },
+//   {
+//     id: 3,
+//     name: "Suyog L",
+//     role: "Co-Founder, Cybersecurity Engg",
+//     img: suyog,
+//   },
+//   {
+//     id: 4,
+//     name: "Krishna S",
+//     role: "Co-Founder, CEO",
+//     img: krishna,
+//   },
+//   { id: 5, name: "Kiran Kumar R", role: "Front-end Developer", img: kiran },
+//   { id: 6, name: "Suraj A", role: "Backend developer", img: suraj },
+//   { id: 7, name: "Ramanand S", role: "DevOps Engineer", img: ramanand },
+//   {
+//     id: 8,
+//     name: "Harshita S",
+//     role: "R & D",
+//     img: harshitha,
+//   },
+//   {
+//     id: 9,
+//     name: "Shradda P",
+//     role: "Database Engineer",
+//     img: shradda,
+//   },
+//   {
+//     id: 10,
+//     name: "Karthik N K",
+//     role: "Financial Advisor",
+//     img: karthik,
+//   },
+// ];
+
+// const Landingpage = () => {
+//   const items = [1, 2, 3, 4, 5];
+//   const [isMenuOpen, setIsMenuOpen] = useState(false);
+//   const [itemsToShow, setItemsToShow] = useState(5);
+
+//   // Carousel states
+//   const [translateX, setTranslateX] = useState(0);
+//   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
+//   const [isDragging, setIsDragging] = useState(false);
+//   const [dragStart, setDragStart] = useState({ x: 0, translateX: 0 });
+//   const [isTransitioning, setIsTransitioning] = useState(true);
+
+//   // Refs
+//   const carouselRef = useRef(null);
+//   const animationRef = useRef(null);
+//   const autoPlayRef = useRef(null);
+
+//   // Constants
+//   const ITEM_WIDTH = 200; // Width of each item including gap
+//   const TOTAL_WIDTH = team.length * ITEM_WIDTH;
+//   const ANIMATION_DURATION = 10000; // 10 seconds for full cycle
+//   const DRAG_THRESHOLD = 50;
+
+//   const [startIndex, setStartIndex] = useState(0);
+
+//   const nextSlide = () => {
+//     setStartIndex((prev) => (prev + 1) % items.length);
+//   };
+
+//   const prevSlide = () => {
+//     setStartIndex((prev) => (prev - 1 + items.length) % items.length);
+//   };
+
+//   const visibleItems = [
+//     items[startIndex],
+//     items[(startIndex + 1) % items.length],
+//     items[(startIndex + 2) % items.length],
+//   ];
+
+//   // Smooth continuous animation
+//   useEffect(() => {
+//     if (!isAutoPlaying || isDragging) return;
+
+//     const startTime = Date.now();
+//     const startTranslateX = translateX;
+
+//     const animate = () => {
+//       const elapsed = Date.now() - startTime;
+//       const progress = (elapsed % ANIMATION_DURATION) / ANIMATION_DURATION;
+//       const newTranslateX = -(progress * TOTAL_WIDTH);
+
+//       setTranslateX(newTranslateX);
+
+//       if (isAutoPlaying && !isDragging) {
+//         animationRef.current = requestAnimationFrame(animate);
+//       }
+//     };
+
+//     animationRef.current = requestAnimationFrame(animate);
+
+//     return () => {
+//       if (animationRef.current) {
+//         cancelAnimationFrame(animationRef.current);
+//       }
+//     };
+//   }, [isAutoPlaying, isDragging, TOTAL_WIDTH, ANIMATION_DURATION]);
+
+//   // Handle manual navigation
+//   const nextSlideTeam = useCallback(() => {
+//     if (isDragging) return;
+
+//     setIsTransitioning(true);
+//     const currentIndex =
+//       Math.abs(Math.round(translateX / ITEM_WIDTH)) % team.length;
+//     const nextIndex = (currentIndex + 1) % team.length;
+//     setTranslateX(-nextIndex * ITEM_WIDTH);
+
+//     // Resume auto-play after a delay
+//     setTimeout(() => {
+//       setIsAutoPlaying(true);
+//     }, 2000);
+//   }, [translateX, isDragging, ITEM_WIDTH]);
+
+//   const prevSlideTeam = useCallback(() => {
+//     if (isDragging) return;
+
+//     setIsTransitioning(true);
+//     const currentIndex =
+//       Math.abs(Math.round(translateX / ITEM_WIDTH)) % team.length;
+//     const prevIndex = (currentIndex - 1 + team.length) % team.length;
+//     setTranslateX(-prevIndex * ITEM_WIDTH);
+
+//     // Resume auto-play after a delay
+//     setTimeout(() => {
+//       setIsAutoPlaying(true);
+//     }, 2000);
+//   }, [translateX, isDragging, ITEM_WIDTH]);
+
+//   // Mouse drag handlers
+//   const handleMouseDown = useCallback(
+//     (e) => {
+//       if (e.button !== 0) return;
+
+//       setIsDragging(true);
+//       setIsAutoPlaying(false);
+//       setIsTransitioning(false);
+//       setDragStart({ x: e.clientX, translateX });
+
+//       document.body.style.userSelect = "none";
+//       document.body.style.cursor = "grabbing";
+//     },
+//     [translateX]
+//   );
+
+//   const handleMouseMove = useCallback(
+//     (e) => {
+//       if (!isDragging) return;
+
+//       const deltaX = e.clientX - dragStart.x;
+//       const newTranslateX = dragStart.translateX + deltaX;
+//       setTranslateX(newTranslateX);
+//     },
+//     [isDragging, dragStart]
+//   );
+
+//   const handleMouseUp = useCallback(
+//     (e) => {
+//       if (!isDragging) return;
+
+//       const deltaX = e.clientX - dragStart.x;
+
+//       setIsDragging(false);
+//       setIsTransitioning(true);
+//       document.body.style.userSelect = "";
+//       document.body.style.cursor = "";
+
+//       // Snap to nearest item if drag was significant
+//       if (Math.abs(deltaX) > DRAG_THRESHOLD) {
+//         const direction = deltaX > 0 ? 1 : -1;
+//         const currentIndex =
+//           Math.abs(Math.round(translateX / ITEM_WIDTH)) % team.length;
+//         const targetIndex =
+//           (currentIndex - direction + team.length) % team.length;
+//         setTranslateX(-targetIndex * ITEM_WIDTH);
+//       }
+
+//       // Resume auto-play after delay
+//       setTimeout(() => {
+//         setIsAutoPlaying(true);
+//       }, 2000);
+//     },
+//     [isDragging, dragStart, translateX, DRAG_THRESHOLD, ITEM_WIDTH]
+//   );
+
+//   // Touch handlers with passive event listener fix
+//   const handleTouchStart = useCallback(
+//     (e) => {
+//       const touch = e.touches[0];
+//       setIsDragging(true);
+//       setIsAutoPlaying(false);
+//       setIsTransitioning(false);
+//       setDragStart({ x: touch.clientX, translateX });
+//     },
+//     [translateX]
+//   );
+
+//   const handleTouchMove = useCallback(
+//     (e) => {
+//       if (!isDragging) return;
+
+//       const touch = e.touches[0];
+//       const deltaX = touch.clientX - dragStart.x;
+//       const deltaY = touch.clientY - dragStart.y;
+
+//       // Only prevent default for horizontal swipes
+//       if (Math.abs(deltaX) > Math.abs(deltaY)) {
+//         e.preventDefault();
+//       }
+
+//       const newTranslateX = dragStart.translateX + deltaX;
+//       setTranslateX(newTranslateX);
+//     },
+//     [isDragging, dragStart]
+//   );
+
+//   const handleTouchEnd = useCallback(
+//     (e) => {
+//       if (!isDragging) return;
+
+//       const touch = e.changedTouches[0];
+//       const deltaX = touch.clientX - dragStart.x;
+
+//       setIsDragging(false);
+//       setIsTransitioning(true);
+
+//       // Snap to nearest item if swipe was significant
+//       if (Math.abs(deltaX) > DRAG_THRESHOLD) {
+//         const direction = deltaX > 0 ? 1 : -1;
+//         const currentIndex =
+//           Math.abs(Math.round(translateX / ITEM_WIDTH)) % team.length;
+//         const targetIndex =
+//           (currentIndex - direction + team.length) % team.length;
+//         setTranslateX(-targetIndex * ITEM_WIDTH);
+//       }
+
+//       // Resume auto-play after delay
+//       setTimeout(() => {
+//         setIsAutoPlaying(true);
+//       }, 2000);
+//     },
+//     [isDragging, dragStart, translateX, DRAG_THRESHOLD, ITEM_WIDTH]
+//   );
+
+//   // Pause auto-play on hover
+//   const handleMouseEnter = useCallback(() => {
+//     setIsAutoPlaying(false);
+//   }, []);
+
+//   const handleMouseLeave = useCallback(() => {
+//     if (!isDragging) {
+//       setIsAutoPlaying(true);
+//     }
+//   }, [isDragging]);
+
+//   // Global mouse event handlers
+//   useEffect(() => {
+//     if (isDragging) {
+//       document.addEventListener("mousemove", handleMouseMove);
+//       document.addEventListener("mouseup", handleMouseUp);
+//     }
+
+//     return () => {
+//       document.removeEventListener("mousemove", handleMouseMove);
+//       document.removeEventListener("mouseup", handleMouseUp);
+//     };
+//   }, [isDragging, handleMouseMove, handleMouseUp]);
+
+//   // Generate extended team array for seamless loop
+//   const extendedTeam = [...team, ...team, ...team]; // Triple for smooth infinite scroll
+
+//   useEffect(() => {
+//     const handleResize = () => {
+//       if (window.innerWidth <= 1024) {
+//         setItemsToShow(3); // Mobile & Tablet
+//       } else {
+//         setItemsToShow(5); // Desktop
+//       }
+//     };
+
+//     // Run on load
+//     handleResize();
+
+//     // Listen for resize
+//     window.addEventListener("resize", handleResize);
+//     return () => window.removeEventListener("resize", handleResize);
+//   }, []);
+
+//   // Generate visible items dynamically
+//   const visibleItemsTeam = extendedTeam;
+
+//   const handleDotClick = (index) => {
+//     setIsTransitioning(true);
+//     setTranslateX(-index * ITEM_WIDTH);
+//     setIsAutoPlaying(false);
+
+//     // Resume auto-play after a delay
+//     setTimeout(() => {
+//       setIsAutoPlaying(true);
+//     }, 2000);
+//   };
+
+//   const toggleMenu = () => {
+//     setIsMenuOpen(!isMenuOpen);
+//   };
+
+//   return (
+//     <div className="container">
+//       <nav className="navbar">
+//         <div className="logo">
+//           <img src={Logo} alt="Matrica Logo" />
+//         </div>
+
+//         <ul className={`nav-links ${isMenuOpen ? "nav-links-open" : ""}`}>
+//           <li>
+//             <a href="#about" onClick={() => setIsMenuOpen(false)}>
+//               About
+//             </a>
+//           </li>
+//           <li>
+//             <a href="#products" onClick={() => setIsMenuOpen(false)}>
+//               Products
+//             </a>
+//           </li>
+//           <li>
+//             <a href="#blogs" onClick={() => setIsMenuOpen(false)}>
+//               Blogs
+//             </a>
+//           </li>
+//           <li>
+//             <a href="#contact" onClick={() => setIsMenuOpen(false)}>
+//               Contact
+//             </a>
+//           </li>
+//         </ul>
+
+//         <div className="nav-actions">
+//           <span className="search-icon">
+//             <FaSearch />
+//           </span>
+//           <button className="contact-btn">Get in touch</button>
+//           <button className="menu-toggle" onClick={toggleMenu}>
+//             {isMenuOpen ? <FaTimes /> : <FaBars />}
+//           </button>
+//         </div>
+//       </nav>
+
+//       <div className="hero-container">
+//         <div className="hero-section">
+//           <h1 className="heading1">Dive-in to our</h1>
+//           <h1 className="heading2">CYBERSECURITY WEB</h1>
+//           <p className="sub-text">Looking for</p>
+
+//           <div className="hero-btn-ctnr">
+//             <button className="hero-btn1">Our Services</button>
+//             <button className="hero-btn2">Our Products</button>
+//           </div>
+//         </div>
+//       </div>
+
+//       <div className="services-ctnr">
+//         <div className="services-left">
+//           <span className="section-title">Our Services</span>
+//           <h1 className="services-content1">
+//             Comprehensive, Reliable Services Crafted to Exceed Your Expectations
+//           </h1>
+//           <h1 className="services-content2">
+//             From personalized solutions to expert execution, we prioritize
+//             quality, reliability, and customer satisfaction in everything we do.
+//             Let us be your trusted partner in achieving success.
+//           </h1>
+//         </div>
+//         <div className="services-right"></div>
+//       </div>
+
+//       <div className="carousel">
+//         <button className="arrow left" onClick={prevSlide}>
+//           <FaChevronLeft />
+//         </button>
+
+//         <div className="carousel-track">
+//           {visibleItems.map((item, index) => (
+//             <div key={index} className="carousel-item">
+//               <img src={item} className="carousel-image" />
+//             </div>
+//           ))}
+//         </div>
+
+//         <button className="arrow right" onClick={nextSlide}>
+//           <FaChevronRight />
+//         </button>
+
+//         <div className="carousel-dots">
+//           {items.map((_, index) => (
+//             <div
+//               key={index}
+//               className={`dot ${startIndex === index ? "active" : ""}`}
+//               onClick={() => handleDotClick(index)}
+//             >
+ //            //   {<img src={item.img} alt={`item-${index}`} />} 
+//             </div>
+//           ))}
+//         </div>
+//       </div>
+
+//       <div className="display-card">
+//         <div className="display-container">
+//           <div className="display-image "></div>
+//           <div className="display-image "></div>
+//           <div className="display-image "></div>
+//           <div className="display-image "></div>
+//           <div className="display-image "></div>
+//         </div>
+//       </div>
+
+//       <div className="product-ctnr">
+//         <div className="product-left">
+//           <h1 className="product-content1">
+//             Psychy OS is our new product. Go to operating system for geeks.
+//           </h1>
+//           <h1 className="product-content2">
+//             Hello Geeks, want some exciting flashing on your screen? Hop in to
+//             Psychy OS. Want to explore more? Welcome,
+//           </h1>
+//           <button className="product-btn">Get in touch</button>
+//         </div>
+//         <div className="product-right"></div>
+//       </div>
+
+//       <div className="product1-ctnr">
+//         <div className="product1-left"></div>
+
+//         <div className="product1-right">
+//           <h1 className="product1-content1">
+//             Cygnil is our pride, here it gets personal. Your data is private.
+//           </h1>
+//           <h1 className="product1-content2">
+//             Hello Geeks, want some exciting flashing on your screen? Hop in to
+//             Psychy OS. Want to explore more? Welcome,
+//           </h1>
+//           <button className="product1-btn">Get in touch</button>
+//         </div>
+//       </div>
+
+//       <div className="why-choose-us">
+//         <h1 className="wcu-title">Why Choose Us</h1>
+//         <h2 className="wcu-content">
+//           Hello Geeks, want some exciting flashing on your screen? Hop in to
+//           Psychy OS. Want to explore more? Welcome,
+//         </h2>
+//       </div>
+
+//       <div className="git-ctnr">
+//         <div className="git-left">
+//           <span className="git-title">Get in touch</span>
+//           <h1 className="git-content1">
+//             Start the Conversation - Reach Out Anytime
+//           </h1>
+//           <h1 className="git-content2">
+//             We're here to listen! Whether you have questions, feedback, or just
+//             want to say hello, feel free to reach out.
+//           </h1>
+//           <div className="git-info">
+//             <div className="git-info-ctnr">
+//               <GoLocation className="info-logo" size={20} color="black" />
+//               <h1 className="info-address">
+//                 Registered Office : #259, 27th cross, 14th main, BSK II Stage,
+//                 <br /> Bengaluru - 560070 <br />
+//                 Branch Office : #745, 15th main, 18th cross, BSK II Stage,
+//                 <br />
+//                 Bengaluru - 560070
+//               </h1>
+//             </div>
+//             <div className="git-info-ctnr">
+//               <CiMail className="info-logo" size={20} color="black" />
+//               <h1 className="info-address">info@matricanetworks.com</h1>
+//             </div>
+//             <div className="git-info-ctnr">
+//               <MdOutlineCall className="info-logo" size={20} color="black" />
+//               <h1 className="info-address">+91 94817 36618</h1>
+//             </div>
+//           </div>
+//         </div>
+//         <div className="git-right">
+//           <h2 className="form-tag">How can we help?</h2>
+//           <form className="contact-form">
+//             <input type="text" placeholder="First Name" />
+//             <input type="text" placeholder="Second Name" />
+//             <input type="email" placeholder="Email" />
+//             <input type="tel" placeholder="Ph. Number" />
+
+//             <select>
+//               <option>Service required</option>
+//               <option>Web Development</option>
+//               <option>UI/UX Design</option>
+//               <option>App Development</option>
+//             </select>
+
+//             <textarea placeholder="Write a message"></textarea>
+
+//             <button type="submit" className="submit-btn">
+//               Get in touch
+//             </button>
+//           </form>
+//         </div>
+//       </div>
+
+//       <div className="team-ctnr">
+//         <span className="team-title">Our team</span>
+//         <h1 className="team-content1">
+//           How We've Empowered Businesses with Innovative Tech Solutions
+//         </h1>
+
+//         <div
+//           className="team-carousel"
+//           ref={carouselRef}
+//           onMouseEnter={handleMouseEnter}
+//           onMouseLeave={handleMouseLeave}
+//         >
+//           <div
+//             className="team-carousel-track"
+//             onMouseDown={handleMouseDown}
+//             onTouchStart={handleTouchStart}
+//             onTouchMove={handleTouchMove}
+//             onTouchEnd={handleTouchEnd}
+//             style={{
+//               transform: `translateX(${translateX}px)`,
+//               transition:
+//                 isTransitioning && !isDragging
+//                   ? "transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)"
+//                   : "none",
+//               cursor: isDragging ? "grabbing" : "grab",
+//             }}
+//           >
+//             <button
+//               className="team-arrow left"
+//               onClick={prevSlideTeam}
+//               onMouseDown={(e) => e.stopPropagation()}
+//             >
+//               <FaChevronLeft />
+//             </button>
+//             {visibleItemsTeam.map((member, index) => (
+//               <div key={`${member.id}-${index}`} className="team-carousel-item">
+//                // Image container 
+//                 <div className="team-img-box">
+//                   <img
+//                     src={member.img}
+//                     alt={member.name}
+//                     className="team-img"
+//                     draggable={false}
+//                   />
+//                 </div>
+
+//                 <p className="team-role">
+//                   <span className="team-dot-symbol">●</span> {member.role}
+//                 </p>
+
+//                 <h3 className="team-name">{member.name}</h3>
+//               </div>
+//             ))}
+
+//             <button
+//               className="team-arrow right"
+//               onClick={nextSlideTeam}
+//               onMouseDown={(e) => e.stopPropagation()}
+//             >
+//               <FaChevronRight />
+//             </button>
+//           </div>
+
+//           <div className="team-carousel-dots">
+//             {team.map((_, index) => (
+//               <span
+//                 key={index}
+//                 className={`team-dot ${
+//                   Math.abs(Math.round(translateX / ITEM_WIDTH)) %
+//                     team.length ===
+//                   index
+//                     ? "active"
+//                     : ""
+//                 }`}
+//                 onClick={() => handleDotClick(index)}
+//               ></span>
+//             ))}
+//           </div>
+//         </div>
+//       </div>
+
+//       <div className="service">
+//         <div className="service1">Service 1</div>
+//         <div className="service1">Service 2</div>
+//         <div className="service1">Service 3</div>
+//         <div className="service1">Service 4</div>
+//         <div className="service1">Service 5</div>
+//       </div>
+
+//       <div className="team-ctnr">
+//         <span className="team-title">Our team</span>
+//         <h1 className="team-content1">About us</h1>
+//       </div>
+
+//       <footer className="footer">
+//         <div className="footer-container">
+//           <div className="footer-col">
+//             <div className="footer-item">
+//               <GoLocation className="footer-icon" />
+//               <div>
+//                 <h4>Location</h4>
+//                 <p>
+//                   Registered Office : #259, 27th cross, 14th main, BSK II Stage,
+//                   <br />
+//                   Bengaluru - 560070 <br />
+//                   Branch Office : #745, 15th main, 18th cross, BSK II Stage,
+//                   <br />
+//                   Bengaluru - 560070
+//                 </p>
+//               </div>
+//             </div>
+
+//             <div className="footer-item">
+//               <MdAlarmOn className="footer-icon" />
+//               <div>
+//                 <h4>Work Hours</h4>
+//                 <p>
+//                   Monday - Friday (24 Hrs tech support) <br />
+//                   9:00 am - 6:00 pm
+//                 </p>
+//               </div>
+//             </div>
+
+//             <div className="footer-item">
+//               <MdOutlinePersonPin className="footer-icon" />
+//               <div>
+//                 <h4>Contact Us</h4>
+//                 <p>info@matrica.com</p>
+//                 <p>+91 47873 97445</p>
+//               </div>
+//             </div>
+//           </div>
+
+//           <div className="footer-links">
+//             <h4>Pages</h4>
+
+//             <a href="#">About</a>
+//             <a href="#">Blog</a>
+//             <a href="#">Contact</a>
+//             <a href="#">Product</a>
+//             <a href="#">Careers</a>
+//           </div>
+
+//           <div className="footer-newsletter">
+//             <h4>Newsletter</h4>
+//             <p>Get the latest tip for cybersecurity practices</p>
+
+//             <div className="newsletter-form">
+//               <input type="email" placeholder="Enter your email" />
+//               <button>
+//                 <FaArrowRight />
+//               </button>
+//             </div>
+
+//             <div className="newsletter-privacy">
+//               <input type="checkbox" className="custom-checkbox" />
+//               <span>By subscribing, you accept privacy policy</span>
+//             </div>
+
+//             <h4 className="follow">Follow Us</h4>
+//           </div>
+//         </div>
+
+//         <div className="footer-bottom">
+//           © Copyright 2025 Matrica Networks Pvt Ltd All rights reserved
+//         </div>
+//       </footer>
+//     </div>
+//   );
+// };
+
+// export default Landingpage;
+*/
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a1a;
+}
+
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: #1a1a1a;
+  color: #f2f5f7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  position: relative;
+}
+
+.logo img {
+  width: 140px;
+  height: 35px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  width: 30%;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f2f5f7;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+  transition: color 0.3s ease;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-icon {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact-btn {
+  height: 40px;
+  width: 120px;
+  background-color: #b6fdff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #111;
+  font-weight: 500;
+}
+
+.contact-btn:hover {
+  background-color: #95e8f0;
+}
+
+.contact-btn:active {
+  transform: scale(0.95);
+  background-color: #95e8f0;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #f2f5f7;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.hero-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading1 {
+  font-size: 48px;
+  color: #fff;
+  font-weight: 400;
+  font-family: "Montserrat", sans-serif;
+  margin-top: 60px;
+}
+
+.heading2 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  padding: 12px;
+  background: linear-gradient(90deg, #091968 0%, #405be6 100%);
+}
+
+.sub-text {
+  color: #f2f5f7;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 24px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.hero-btn-ctnr {
+  display: flex;
+  gap: 40px;
+}
+
+.hero-btn1,
+.hero-btn2 {
+  height: 40px;
+  width: 120px;
+  font-size: 16px;
+  font-family: "IBM Plex sans", sans-serif;
+  font-weight: 400;
+  background-color: #b6fdff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+}
+
+.hero-btn2 {
+  color: #b6fdff;
+  background-color: #1a1a1a;
+  border: 1px solid #b6fdff;
+}
+
+.services-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.services-left {
+  width: 50%;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  gap: 12px;
+  margin: 40px 0;
+  color: #aafcff;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #b6fdff;
+}
+
+.services-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+  margin-bottom: 20px;
+}
+
+.services-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+
+.services-right {
+  height: 400px;
+  width: 500px;
+  border-radius: 20px;
+  margin-top: 30px;
+  background-color: #d9d9d9;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 740px;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.carousel-item {
+  width: 160px;
+  height: 150px;
+  background: #d9d9d9;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.carousel-image {
+  object-fit: cover;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #d9d9d9;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.arrow.left {
+  left: 20px;
+}
+
+.arrow.right {
+  right: 20px;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #00aaff;
+}
+
+.display-card {
+  height: 200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+}
+
+.display-container {
+  width: 78%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.display-image {
+  height: 140px;
+  width: 200px;
+  border-radius: 20px;
+  background-color: #d9d9d9;
+}
+
+.product-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 80px 0px;
+  gap: 20px;
+}
+
+.product-left {
+  width: 50%;
+}
+
+.product-btn {
+  border: none;
+  color: #1a1a1a;
+  border-radius: 8px;
+  width: 120px;
+  height: 40px;
+  margin-top: 80px;
+  background-color: #b6fdff;
+  font-family: "IBM Plex sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.product-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+  margin-bottom: 30px;
+}
+
+.product-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+
+.product-right {
+  height: 400px;
+  width: 500px;
+  border-radius: 20px;
+  margin-top: 30px;
+  background-color: #d9d9d9;
+}
+
+.product1-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 80px 0px;
+  gap: 20px;
+}
+
+.product1-right {
+  width: 50%;
+}
+
+.product1-btn {
+  border: none;
+  color: #1a1a1a;
+  border-radius: 8px;
+  width: 120px;
+  height: 40px;
+  margin-top: 80px;
+  background-color: #b6fdff;
+  font-family: "IBM Plex sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.product1-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+  margin-bottom: 30px;
+}
+
+.product1-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+
+.product1-left {
+  height: 400px;
+  width: 500px;
+  border-radius: 20px;
+  margin-top: 30px;
+  background-color: #d9d9d9;
+}
+
+.why-choose-us {
+  height: 250px;
+  width: 100%;
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.wcu-title {
+  font-size: 36px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #f2f5f7;
+}
+
+.wcu-content {
+  font-size: 24px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+  text-align: center;
+  max-width: 30%;
+}
+
+.git-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px;
+  gap: 20px;
+}
+
+.git-left {
+  width: 50%;
+}
+
+.git-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  gap: 12px;
+  margin: 40px 0;
+  color: #aafcff;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.git-title::before,
+.git-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #b6fdff;
+}
+
+.git-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff 0%, #405be6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.git-content2 {
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;
+}
+
+.git-info {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.git-info-ctnr {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.info-logo {
+  background-color: #d9d9d9;
+  padding: 8px;
+  height: 42px;
+  width: 42px;
+  border-radius: 4px;
+}
+
+.info-address {
+  font-size: 17px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #f2f5f7;
+}
+
+.git-right {
+  height: 500px;
+  width: 620px;
+  border-radius: 20px;
+  margin-top: 80px;
+  background-color: #636363;
+  border: 1px solid #f2f5f7;
+  padding: 40px;
+}
+
+.form-tag {
+  font-size: 32px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 12px;
+  height: 45px;
+  width: 222px;
+  border-radius: 4px;
+  border: none;
+  background: #d9d9d9;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "IBM Plex sans", sans-serif;
+  color: #7e7c7c;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.contact-form select {
+  cursor: pointer;
+}
+
+.submit-btn {
+  height: 40px;
+  width: 120px;
+  margin-top: -80px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "IBM Plex Sans", sans-serif;
+  background-color: #b6fdff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  border: 1px solid #fff;
+}
+
+.team-ctnr {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px;
+  flex-direction: column;
+}
+
+.team-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  gap: 12px;
+  margin: 40px 0;
+  color: #aafcff;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.team-title::before,
+.team-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #b6fdff;
+}
+
+.team-content1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff 0%, #405be6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  width: 70%;
+  text-align: center;
+}
+
+.team-carousel {
+  width: 100%;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.team-carousel-track {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  will-change: transform;
+  backface-visibility: hidden;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  overflow: visible;
+}
+
+.team-carousel-item {
+  flex: 0 0 180px;
+  width: 180px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 24px;
+  text-align: center;
+  font-family: "IBM Plex Sans", sans-serif;
+  color: #fff;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transform-origin: center;
+}
+
+.team-carousel-item:hover {
+  transform: translateY(-10px) scale(1.05);
+  filter: brightness(1.1);
+}
+
+.team-carousel-item:hover .team-img-box {
+  box-shadow: 0 20px 40px rgba(182, 253, 255, 0.3);
+}
+
+.team-carousel-item:hover .team-name {
+  color: #b6fdff;
+}
+
+.team-img-box {
+  width: 180px;
+  height: 160px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.team-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.team-carousel-item:hover .team-img {
+  transform: scale(1.1);
+}
+
+.team-role {
+  font-size: 16px;
+  width: 170px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #f2f5f7;
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: color 0.3s ease;
+}
+
+.team-dot-symbol {
+  color: #b6fdff;
+  font-size: 20px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.1);
+  }
+}
+
+.team-name {
+  font-size: 24px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  margin: 0;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.team-arrow {
+  font-size: 20px;
+  color: #d9d9d9;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+  padding: 10px;
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.team-arrow:hover {
+  background: rgba(182, 253, 255, 0.2);
+  color: #b6fdff;
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(182, 253, 255, 0.3);
+}
+
+.team-arrow:active {
+  transform: scale(0.95);
+}
+
+.team-arrow.left {
+  order: -1;
+  margin-right: 20px;
+}
+
+.team-arrow.right {
+  order: 1;
+  margin-left: 20px;
+}
+
+.team-carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.team-dot {
+  height: 10px;
+  width: 10px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-dot::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, #b6fdff, #405be6);
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.team-dot:hover {
+  background-color: #888;
+  transform: scale(1.2);
+}
+
+.team-dot:hover::before {
+  opacity: 0.5;
+}
+
+.team-dot.active {
+  background-color: #b6fdff;
+  transform: scale(1.3);
+  box-shadow: 0 0 10px rgba(182, 253, 255, 0.5);
+}
+
+.team-dot.active::before {
+  opacity: 1;
+}
+
+@keyframes smoothSlide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .team-carousel-item {
+    flex: 0 0 120px;
+    width: 120px;
+  }
+
+  .team-img-box {
+    width: 120px;
+    height: 110px;
+  }
+
+  .team-img {
+    height: 100px;
+  }
+
+  .team-role {
+    width: 120px;
+    font-size: 12px;
+  }
+
+  .team-name {
+    font-size: 16px;
+  }
+}
+
+.service {
+  height: 140px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+}
+
+.service1 {
+  color: #ffffff;
+  font-size: 36px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.footer {
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+  width: 100%;
+  min-height: 575px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-container {
+  width: 78%;
+  display: flex;
+  gap: 40px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex: 1;
+  margin-top: 60px;
+}
+
+.footer-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.footer-icon {
+  font-size: 36px;
+  color: #f2f5f7;
+}
+
+.footer-col h4 {
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.footer-col p {
+  font-size: 20px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.footer-links {
+  flex: 0 0 200px;
+  border-left: 1px solid #f2f5f7;
+  border-right: 1px solid #f2f5f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-links h4 {
+  margin-top: 60px;
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-newsletter h4 {
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 15px;
+  margin-top: 60px;
+}
+
+.footer-newsletter {
+  flex: 0 0 300px;
+  margin-top: 60px;
+}
+
+.footer-newsletter p {
+  margin-bottom: 35px;
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.newsletter-form {
+  display: flex;
+  margin-bottom: 10px;
+  background-color: #d9d9d9;
+  height: 42px;
+  width: 214px;
+  border: none;
+  border-radius: 8px;
+}
+
+.newsletter-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #1a1a1a;
+  background-color: #d9d9d9;
+}
+
+.newsletter-form button {
+  background: linear-gradient(90deg, #243380 0%, #405be6 100%);
+  border: none;
+  margin: 3px;
+  padding: 10px;
+  border-radius: 8px;
+  color: #f2f5f7;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.newsletter-form button:hover {
+  opacity: 0.9;
+}
+
+.custom-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: 2px solid white;
+  width: 20px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.custom-checkbox:checked::after {
+  content: "✔";
+  color: #f2f5f7;
+  font-size: 14px;
+  position: absolute;
+}
+
+.newsletter-privacy {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.follow {
+  margin-top: 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 24px;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin: 40px;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  Navbar adjustments
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .logo img {
+    width: 120px;
+    height: 30px;
+  }
+
+  .nav-links {
+    width: 40%;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .contact-btn {
+    width: 110px;
+    height: 38px;
+    font-size: 15px;
+  }
+
+  Hero section
+  .heading1,
+  .heading2 {
+    font-size: 40px;
+  }
+
+  .sub-text {
+    font-size: 20px;
+  }
+
+  Main containers
+  .services-ctnr,
+  .product-ctnr,
+  .product1-ctnr,
+  .git-ctnr,
+  .team-ctnr {
+    width: 90%;
+    margin: 50px auto;
+  }
+
+  Content text sizing
+  .services-content1,
+  .product-content1,
+  .product1-content1,
+  .git-content1,
+  .team-content1 {
+    font-size: 38px;
+  }
+
+  .services-content2,
+  .product-content2,
+  .product1-content2,
+  .git-content2 {
+    font-size: 22px;
+  }
+
+  Image containers
+  .services-right,
+  .product-right,
+  .product1-left {
+    width: 420px;
+    height: 320px;
+  }
+
+  Display cards
+  .display-container {
+    width: 90%;
+  }
+
+  .display-image {
+    width: 160px;
+    height: 110px;
+  }
+
+  Contact form
+  .git-right {
+    width: 480px;
+    height: 420px;
+    padding: 25px;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    width: 170px;
+  }
+
+  Carousels
+  .carousel {
+    max-width: 650px;
+  }
+
+  .carousel-item {
+    width: 150px;
+    height: 140px;
+  }
+
+  .team-carousel {
+    max-width: 650px;
+  }
+
+  .team-img-box {
+    width: 160px;
+    height: 150px;
+  }
+
+  .team-img {
+    height: 140px;
+  }
+
+  .team-role {
+    width: 160px;
+    font-size: 15px;
+  }
+
+  .team-name {
+    font-size: 22px;
+  }
+
+  Services section
+  .service1 {
+    font-size: 30px;
+  }
+
+  Footer adjustments
+  .footer-container {
+    width: 90%;
+  }
+
+  .footer-top {
+    gap: 40px;
+  }
+
+  .footer-col p,
+  .footer-links a,
+  .footer-newsletter p {
+    font-size: 18px;
+  }
+
+  .footer-col h4,
+  .footer-links h4,
+  .footer-newsletter h4 {
+    font-size: 22px;
+  }
+
+  .footer-bottom {
+    font-size: 22px;
+  }
+
+  .footer-newsletter {
+    flex: 0 0 280px;
+  }
+
+  .footer-links {
+    flex: 0 0 180px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  Mobile Navigation
+  .navbar {
+    padding: 0 15px;
+    height: 70px;
+    position: relative;
+  }
+
+  .logo img {
+    width: 100px;
+    height: 25px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #1a1a1a;
+    flex-direction: column;
+    padding: 20px;
+    border-top: 1px solid #333;
+    transform: translateY(-110%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .nav-links-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .nav-links a {
+    font-size: 18px;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+
+  .nav-links a:hover {
+    background-color: #333;
+  }
+
+  .nav-actions {
+    gap: 10px;
+  }
+
+  .contact-btn {
+    width: 100px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .search-icon {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    z-index: 1001;
+  }
+
+  Hero Section
+  .hero-section {
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .heading1,
+  .heading2 {
+    font-size: 32px;
+    margin-top: 40px;
+    line-height: 1.2;
+  }
+
+  .sub-text {
+    font-size: 20px;
+    margin: 16px;
+  }
+
+  .hero-btn-ctnr {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  .hero-btn1,
+  .hero-btn2 {
+    width: 140px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  Main Content Sections
+  .services-ctnr,
+  .product-ctnr,
+  .product1-ctnr {
+    width: 95%;
+    flex-direction: column;
+    margin: 40px auto;
+    gap: 30px;
+  }
+
+  .services-left,
+  .product-left,
+  .product1-right {
+    width: 100%;
+    text-align: center;
+  }
+
+  .services-content1,
+  .product-content1,
+  .product1-content1 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .services-content2,
+  .product-content2,
+  .product1-content2 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .services-right,
+  .product-right,
+  .product1-left {
+    width: 100%;
+    height: 250px;
+    margin: 0;
+  }
+
+  .product-btn,
+  .product1-btn {
+    margin-top: 30px;
+    width: 150px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  .section-title,
+  .git-title,
+  .team-title {
+    width: 250px;
+    font-size: 18px;
+  }
+
+  Display Cards
+  .display-container {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .display-image {
+    width: 120px;
+    height: 80px;
+  }
+
+  Carousel
+  .carousel {
+    max-width: 320px;
+    padding: 10px;
+  }
+
+  .carousel-track {
+    gap: 10px;
+  }
+
+  .carousel-item {
+    width: 90px;
+    height: 80px;
+  }
+
+  .arrow.left {
+    left: -20px;
+  }
+
+  .arrow.right {
+    right: -20px;
+  }
+
+  Why Choose Us
+  .why-choose-us {
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .wcu-title {
+    font-size: 32px;
+  }
+
+  .wcu-content {
+    font-size: 20px;
+    width: 90%;
+  }
+
+  Contact Section
+  .git-ctnr {
+    width: 95%;
+    flex-direction: column;
+    margin: 20px auto;
+    gap: 30px;
+  }
+
+  .git-left {
+    width: 100%;
+    text-align: center;
+  }
+
+  .git-content1 {
+    font-size: 28px;
+  }
+
+  .git-content2 {
+    font-size: 20px;
+  }
+
+  .git-info {
+    margin-top: 30px;
+    gap: 20px;
+  }
+
+  .git-info-ctnr {
+    gap: 25px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-address {
+    font-size: 14px;
+  }
+
+  .git-right {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .form-tag {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    width: 100%;
+    height: 50px;
+    font-size: 16px;
+  }
+
+  .submit-btn {
+    margin-top: 0;
+    width: 100%;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  Team Section
+  .team-ctnr {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .team-content1 {
+    font-size: 28px;
+    width: 100%;
+  }
+
+  .team-carousel {
+    max-width: 320px;
+  }
+
+  .team-carousel-track {
+    gap: 15px;
+  }
+
+  .team-carousel-item {
+    flex: 0 0 auto;
+  }
+
+  .team-img-box {
+    width: 100px;
+    height: 90px;
+  }
+
+  .team-img {
+    height: 80px;
+  }
+
+  .team-role {
+    width: 100px;
+    font-size: 11px;
+  }
+
+  .team-name {
+    font-size: 14px;
+  }
+
+  .team-arrow.left {
+    margin-right: 10px;
+  }
+
+  .team-arrow.right {
+    margin-left: 10px;
+  }
+
+  Services Grid
+  .service {
+    height: auto;
+    padding: 30px 10px;
+    gap: 12px;
+  }
+
+  .service1 {
+    font-size: 15px;
+    text-align: center;
+    width: 100%;
+  }
+
+  Footer Mobile Layout
+  .footer {
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "col col"
+      "links newsletter";
+    gap: 20px;
+  }
+
+  .footer-col,
+  .footer-links,
+  .footer-newsletter {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+  }
+
+  .footer-col {
+    width: 100%;
+    gap: 20px;
+    margin-top: 0;
+    grid-area: col;
+  }
+
+  .footer-col h4,
+  .footer-newsletter h4 {
+    font-size: 20px;
+  }
+
+  .footer-col p,
+  .footer-newsletter p {
+    font-size: 16px;
+  }
+
+  .footer-links {
+    width: 100%;
+    height: auto;
+    border-left: none;
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .footer-links a {
+    font-size: 16px;
+  }
+
+  .footer-newsletter {
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .newsletter-form {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto 15px auto;
+  }
+
+  .newsletter-form input {
+    flex: 1;
+    font-size: 16px;
+  }
+
+  .footer-bottom {
+    font-size: 18px;
+    padding: 0 20px;
+    text-align: center;
+    line-height: 1.4;
+  }
+} 
+ */
+
+/* Reset */
