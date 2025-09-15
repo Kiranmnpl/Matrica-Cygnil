@@ -20,7 +20,15 @@
   justify-content: space-between;
   align-items: center;
   padding: 0 40px;
-  position: relative;
+  position: sticky;
+    top: 0;
+  z-index: 1000;
+}
+
+.services-ctnr,
+.product-ctnr,
+.footer-ctnr {
+  scroll-margin-top: 60px; /* adjust = navbar height (60px) + small gap */
 }
 
 .logo img {
@@ -920,14 +928,15 @@
   background: transparent;
   border: 2px solid white;
   width: 20px;
-  height: 16px;
+  height: 20px;
   cursor: pointer;
 }
 
 .custom-checkbox:checked::after {
   content: "✔";
   color: #f2f5f7;
-  font-size: 14px;
+  font-size: 16px;
+  margin-left: 2px;
   position: absolute;
 }
 
@@ -953,7 +962,11 @@
   font-weight: 700;
   margin: 40px;
 }
-
+.social-icons{
+  margin: 0 8px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+ 
 @media screen and (min-width: 768px) and (max-width: 1024px) {
   /* Navbar adjustments */
   .navbar {

@@ -19,8 +19,13 @@ import {
   FaArrowRight,
   FaTimes,
   FaBars,
+  FaInstagram,
+  FaLinkedin,
+  FaLinkedinIn,
+  FaFacebook,
+  FaFacebookF,
 } from "react-icons/fa";
-import { CiMail } from "react-icons/ci";
+import { CiInstagram, CiLinkedin, CiMail } from "react-icons/ci";
 import { MdOutlineCall, MdAlarmOn, MdOutlinePersonPin } from "react-icons/md";
 import { GoLocation } from "react-icons/go";
 
@@ -117,6 +122,16 @@ const Landingpage = () => {
     setIsMenuOpen(!isMenuOpen);
   };
 
+  const scrollToSection = (className) => {
+    const section = document.querySelector(`.${className}`);
+    if (section) {
+      section.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }
+  };
+
   return (
     <div className="container">
       <nav className="navbar">
@@ -125,22 +140,23 @@ const Landingpage = () => {
         </div>
 
         <ul className={`nav-links ${isMenuOpen ? "nav-links-open" : ""}`}>
-          <li>
+          <li onClick={() => scrollToSection("services-ctnr")} >
+              
             <a href="#about" onClick={() => setIsMenuOpen(false)}>
               About
             </a>
           </li>
-          <li>
+          <li onClick={() => scrollToSection("product-ctnr")} >
             <a href="#products" onClick={() => setIsMenuOpen(false)}>
               Products
             </a>
           </li>
-          <li>
+          {/* <li>
             <a href="#blogs" onClick={() => setIsMenuOpen(false)}>
               Blogs
             </a>
-          </li>
-          <li>
+          </li> */}
+          <li onClick={() => scrollToSection("footer")} >
             <a href="#contact" onClick={() => setIsMenuOpen(false)}>
               Contact
             </a>
@@ -366,7 +382,7 @@ const Landingpage = () => {
         </div>
       </div>
 
-      <div className="service">
+      {/* <div className="service">
         <div className="service1">Service 1</div>
         <div className="service1">Service 2</div>
         <div className="service1">Service 3</div>
@@ -375,9 +391,8 @@ const Landingpage = () => {
       </div>
 
       <div className="team-ctnr">
-        {/* <span className="team-title">Our team</span> */}
         <h1 className="team-content1">About us</h1>
-      </div>
+      </div> */}
 
       <footer className="footer">
         <div className="footer-container">
@@ -413,8 +428,8 @@ const Landingpage = () => {
               <MdOutlinePersonPin className="footer-icon" />
               <div>
                 <h4>Contact Us</h4>
-                <p>info@matrica.com</p>
-                <p>+91 47873 97445</p>
+                <p>info@matricanetworks.com</p>
+                <p>+91 94817 36618</p>
               </div>
             </div>
           </div>
@@ -448,6 +463,15 @@ const Landingpage = () => {
             </div>
 
             <h4 className="follow">Follow Us</h4>
+              <a className="social-icons" href="https://www.linkedin.com/company/matrica-networks/posts/?feedView=all" target="_blank" rel="noopener noreferrer">
+                <FaLinkedinIn color="#f2f5f7" size={24} />
+              </a>    {" "} 
+              <a className="social-icons" href="https://www.instagram.com/matricanetworks/" target="_blank" rel="noopener noreferrer">
+                <FaInstagram color="#f2f5f7" size={24} />
+              </a> 
+              <a className="social-icons" href="https://www.facebook.com/people/Matrica-Networks-Pvt-Ltd/61575828217559/?_rdr" target="_blank" rel="noopener noreferrer">
+                <FaFacebookF color="#f2f5f7" size={24} />
+              </a>
           </div>
         </div>
 
