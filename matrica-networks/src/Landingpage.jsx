@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./Landingpage.css";
 import Logo from "./assets/logo.png";
+import psychy from "./assets/psychy.jpeg";
+
 import suyog from "./assets/team/suyog.png";
 import krishna from "./assets/team/krishna.png";
 import karthik from "./assets/team/karthik.jpg";
@@ -49,7 +51,7 @@ const team = [
   { id: 7, name: "Ramanand S", role: "DevOps Engineer", img: ramanand },
   {
     id: 8,
-    name: "Harshita S",
+    name: "Harshitha S",
     role: "R & D",
     img: harshitha,
   },
@@ -253,7 +255,9 @@ const Landingpage = () => {
           </h1>
           <button className="product-btn">Get in touch</button>
         </div>
-        <div className="product-right"></div>
+        <div className="product-right">
+          <img src={psychy} alt="PSYCHY" className="product-img"/>
+        </div>
       </div>
 
       <div className="product1-ctnr">
@@ -274,7 +278,7 @@ const Landingpage = () => {
       <div className="why-choose-us">
         <h1 className="wcu-title">Why Choose Us</h1>
         <h2 className="wcu-content">
-          Hello Geeks, want some exciting flashing on your screen? Hop in to
+          Hello Geeks, want some exciting flashing on your screen? <br/> Hop in to
           Psychy OS. Want to explore more? Welcome,
         </h2>
       </div>
