@@ -1,0 +1,36 @@
+
+.terms-ctnr {
+  max-width: 1000px;
+  background: #f2f5f7;
+  min-height: 100vh;  margin: 40px auto;
+  padding: 20px 60px;
+  text-align: justify;
+  line-height: 1.6;
+  border-radius: 20px;
+  /* box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);  */
+}
+.terms-ctnr h1 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 32px;
+}
+.terms-ctnr h2 {
+  margin: 10px 0;
+  font-size: 24px;
+}
+
+.terms-ctnr p {
+  margin: 10px 0;
+  font-size: 20px;
+}
+.terms-ctnr ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.terms-ctnr li {
+  margin-bottom: 10px;
+  font-size: 18px;
+
+  line-height: 1.6;
+}

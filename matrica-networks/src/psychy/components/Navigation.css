@@ -1,0 +1,246 @@
+
+.psychy-navbar {
+  background: rgba(255, 255, 255, 0.95);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.psychy-nav-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+.psychy-logo{
+  height: 60px;
+  width: 200px;
+
+}
+.psychy-nav-logo {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+
+}
+.psychy-nav-slogan{
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  margin-left: 50px;
+  margin-top: -14px;
+}
+.psychy-nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.psychy-nav-item {
+  position: relative;
+}
+
+.psychy-nav-link-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.psychy-nav-link {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.3s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.psychy-nav-link:hover {
+  color: #2563eb;
+}
+
+.psychy-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.psychy-dropdown-arrow {
+  transition: transform 0.3s ease;
+}
+
+.psychy-dropdown-arrow.rotate {
+  transform: rotate(180deg);
+}
+
+.psychy-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 220px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 10px 0;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  /* pointer-events: none; */
+}
+
+.psychy-dropdown-menu.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  /* pointer-events: auto; */
+}
+
+.psychy-dropdown-link {
+  display: block;
+  padding: 12px 20px;
+  color: #374151;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  transition: background 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.psychy-dropdown-link:hover {
+  background: #f3f4f6;
+  color: #2563eb;
+}
+
+.psychy-nav-toggle {
+  display: none;
+  cursor: pointer;
+  color: #374151;
+}
+
+@media screen and (max-width: 1024px) {
+  .psychy-nav-menu {
+    gap: 30px;
+  }
+
+  .psychy-nav-link {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .psychy-nav-menu {
+    position: fixed;
+    left: -100%;
+    top: 70px;
+    flex-direction: column;
+    background: white;
+    width: 100%;
+    text-align: left;
+    transition: left 0.3s ease;
+    box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    gap: 0;
+    height: calc(100vh - 70px);
+    overflow-y: auto;
+    align-items: stretch;
+  }
+
+  .psychy-nav-menu.active {
+    left: 0;
+  }
+
+  .psychy-nav-item {
+    margin: 0;
+    padding: 0 20px;
+  }
+
+  .psychy-nav-link {
+    padding: 15px 0;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .psychy-dropdown {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .psychy-nav-link-wrapper {
+    width: 100%;
+  }
+
+  .psychy-dropdown-menu {
+    position: static;
+    box-shadow: none;
+    padding: 0;
+    margin-top: 0;
+    background: #f9fafb;
+    border-radius: 0;
+    transform: none;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+  }
+
+  .psychy-dropdown-menu.show {
+    max-height: 500px;
+    opacity: 1;
+    padding: 10px 0;
+    margin-top: 10px;
+  }
+
+  .psychy-dropdown-link {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .psychy-nav-toggle {
+    display: flex;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .psychy-nav-container {
+    padding: 0 15px;
+  }
+
+  .psychy-nav-logo {
+    font-size: 24px;
+  }
+
+  .psychy-nav-link {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .psychy-nav-logo {
+    font-size: 20px;
+  }
+
+  .psychy-nav-link {
+    font-size: 14px;
+  }
+}

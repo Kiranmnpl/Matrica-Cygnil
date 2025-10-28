@@ -1,0 +1,664 @@
+.psychy-home {
+  margin: 0;
+  padding: 0;
+}
+
+.psychy-hero {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  padding: 120px 20px 60px;
+  position: relative;
+
+}
+
+.psychy-hero-container {
+  height: auto;
+  max-width: 1600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.psychy-hero-image {
+  width: 50%;
+}
+.psychy-hero-video{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50px;
+}
+.psychy-hero-content {
+  width: 50%;
+}
+
+.psychy-hero-title {
+  font-size: 48px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.psychy-hero-description {
+  font-size: 24px;
+  font-weight: 400;
+  font-family: "Roboto", sans-serif;
+  color: #181818;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.psychy-hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.psychy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.psychy-btn-primary {
+  background: #f59e0b;
+  color: white;
+  border-color: #f59e0b;
+}
+
+.psychy-btn-primary:hover {
+  background: #d97706;
+  border-color: #d97706;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3);
+}
+
+.psychy-btn-secondary {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.psychy-btn-secondary:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+.psychy-main-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+}
+
+.psychy-main-title {
+  color: #8961e5;
+  font-size: 48px;
+  font-weight: 600;
+  font-family: "Montserrsat", sans-serif;
+  margin-bottom: 20px;
+}
+
+.psychy-main-subtitle {
+  font-size: 24px;
+  font-family: "Roboto",sans-serif;
+  font-weight: 300;
+  margin-bottom: 60px;
+  color: #35404e;
+}
+
+.psychy-features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.psychy-feature {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  text-align: left;
+  transition: transform 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+}
+
+.psychy-feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.psychy-feature h3 {
+  font-size: 18px;
+  font-family: "Montserrat", sans-serif;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.psychy-feature p {
+  line-height: 1.6;
+  color: #4b5563;
+  font-size: 16px;
+  font-family: "Roboto",sans-serif;
+  font-weight: 300;
+
+}
+
+.psychy-screenshot-section {
+  padding: 60px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.psychy-screenshot-placeholder {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  background: #e5e7eb;
+  border-radius: 12px;
+  font-size: 2rem;
+  color: #6b7280;
+}
+
+.psychy-tools-carousel {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+.psychy-tools-carousel h2 {
+font-size: 48px;
+  font-family: "Montserrat",sans-serif;
+  font-weight: 600;  
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.psychy-tools-carousel p {
+  font-size: 18px;
+  font-family: "Roboto",sans-serif;
+  font-weight:300;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #4b5563;
+}
+
+.psychy-tools-carousel a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.psychy-tools-carousel a:hover {
+  text-decoration: underline;
+}
+/* Wrapper with smooth scrolling & hidden scrollbar */
+.psychy-carousel-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+}
+
+.psychy-carousel-wrapper::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.psychy-carousel-track {
+  display: flex;
+  flex-wrap: nowrap;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* Individual tool card */
+.psychy-tool-card {
+  flex: 0 0 calc(100% / 6);
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.psychy-tool-card-img {
+  width: 100px !important;
+  height: 100px !important; 
+  object-fit: contain;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+.psychy-tool-card-img:hover {
+  transform: scale(1.4);
+}
+.psychy-tool-card-name {
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  color: #1b1c1d !important;
+}
+
+.psychy-platforms-section {
+  padding: 80px 20px;
+  background: #f9fafb;
+}
+
+.psychy-platform-grid {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.psychy-platform {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.psychy-platform:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.psychy-platform-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  /* margin-bottom: 20px; */
+}
+
+.psychy-platform-icon{
+  height: 100px;
+  width: 100px;
+}
+.psychy-platform-icon img{
+  height: 100px;
+  width: 100px;
+
+}
+.psychy-platform-icon-wsl{
+  height: 100px;
+  width: 100px;
+}
+.psychy-platform-icon-wsl img{
+  margin: 20px;
+  height: 60px;
+  width: 60px;
+}
+
+.psychy-platform-icon-utm{
+  height: 100px;
+  width: 100px;
+}
+.psychy-platform-icon-utm img{
+  margin: 20px;
+  height: 60px;
+  width: 60px;
+}
+.psychy-platform-header h3 {
+  color: #111827;
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.psychy-platform p {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 300;  
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.psychy-desktop-section {
+  padding: 80px 20px;
+  background: white;
+}
+
+.psychy-desktop-header {
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 48px;
+  font-weight: 600;    
+  color: #5b2be0;
+  margin-bottom: 60px;
+}
+
+.psychy-desktop-maincard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+.psychy-desktop-card {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.psychy-desktop-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.psychy-desktop-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.psychy-desktop-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.psychy-desktop-logo img{
+  height: 60px;
+}
+
+.psychy-desktop-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.psychy-desktop-title h3{
+  font-size: 24px;
+    font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+}
+.psychy-desktop-text p{
+  font-size: 18px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 300;
+    color: #1f2022;
+  line-height: 1.4;
+
+}
+.psychy-desktop-text h4{
+  font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+    color: #1f2022;
+    padding: 10px 0;
+}
+.psychy-desktop-text ul{
+  font-size: 16px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 300;
+    color: #1f2022;
+    padding: 0 24px;
+    line-height: 1.4;
+}
+.psychy-desktop-env-img{
+  width: 100%;
+  /* padding: 100px 20px; */
+  height: 360px;
+  border-radius: 20px;
+  font-size: 1.5rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+.psychy-footer {
+  background: #000;
+  color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.psychy-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.psychy-footer h4 {
+  margin-bottom: 20px;
+  font-size: 18px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  
+}
+
+.psychy-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.psychy-footer li {
+  margin-bottom: 10px;
+  font-size: 14px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 300;
+}
+
+.psychy-footer a {
+  color: #ddd;
+  text-decoration: none;
+  /* font-size: 0.9rem; */
+  transition: color 0.3s ease;
+}
+
+.psychy-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.psychy-copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+font-size: 16px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 400;  color: #aaa;
+  margin: 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .psychy-hero-container {
+    width: 95%;
+    gap: 40px;
+  }
+
+  .psychy-hero-title {
+    font-size: 2rem;
+  }
+
+  .psychy-platform-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .psychy-hero {
+    padding: 100px 20px 40px;
+  }
+
+  .psychy-hero-container {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+  }
+
+  .psychy-hero-image,
+  .psychy-hero-content {
+    width: 100%;
+  }
+
+  .psychy-hero-image {
+    font-size: 4rem;
+  }
+
+  .psychy-hero-title {
+    font-size: 1.8rem;
+  }
+
+  .psychy-hero-description {
+    font-size: 1rem;
+  }
+
+  .psychy-hero-buttons {
+    justify-content: center;
+  }
+
+  .psychy-main-title {
+    font-size: 2rem;
+  }
+
+  .psychy-main-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .psychy-features {
+    gap: 20px;
+  }
+
+  .psychy-feature {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .psychy-platform-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .psychy-desktop-card {
+    flex-direction: column !important;
+    width: 100%;
+    text-align: center;
+  }
+
+  .psychy-desktop-header {
+    font-size: 2rem;
+  }
+.psychy-desktop-text p,h4,ul{
+  text-align: left;
+}
+  .psychy-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .psychy-hero-image {
+    font-size: 3rem;
+  }
+ .psychy-hero-container {
+        height: auto;
+  }
+  .psychy-hero-title {
+    font-size: 1.5rem;
+  }
+
+  .psychy-hero-description {
+    font-size: 0.95rem;
+  }
+
+  .psychy-btn {
+    padding: 14px 24px;
+    font-size: 13px;
+  }
+
+  .psychy-main-title {
+    font-size: 1.7rem;
+  }
+
+  .psychy-main-subtitle {
+    font-size: 1rem;
+  }
+
+  .psychy-feature {
+    padding: 20px;
+  }
+
+  .psychy-tools-carousel h2 {
+    font-size: 1.8rem;
+  }
+
+  .psychy-desktop-header {
+    font-size: 1.7rem;
+  }
+
+  .psychy-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .psychy-hero-container {
+       height: auto;
+
+  }
+
+  .psychy-hero-title {
+    font-size: 1.3rem;
+
+  }
+
+  .psychy-hero-description {
+    font-size: 0.9rem;
+  }
+
+  .psychy-btn {
+    padding: 12px 20px;
+    font-size: 12px;
+  }
+
+  .psychy-main-title {
+    font-size: 1.5rem;
+  }
+
+  .psychy-main-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .psychy-tools-carousel h2 {
+    font-size: 1.5rem;
+  }
+
+  .psychy-desktop-header {
+    font-size: 1.5rem;
+  }
+
+  .psychy-platform-header h3,
+  .psychy-desktop-title h3 {
+    font-size: 1.2rem;
+  }
+}

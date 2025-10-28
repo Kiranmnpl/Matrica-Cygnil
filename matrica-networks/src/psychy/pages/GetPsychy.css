@@ -1,0 +1,428 @@
+.get-psychy-page {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.get-psychy-hero {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  padding: 120px 20px 80px;
+  text-align: center;
+  color: white;
+}
+
+.hero-content-download {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-content-download svg {
+  margin-bottom: 20px;
+}
+
+.hero-content-download h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero-content-download p {
+  font-size: 1.3rem;
+  opacity: 0.95;
+}
+
+.download-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.download-section,
+.platforms-section-download,
+.requirements-section,
+.installation-section,
+.help-section {
+  margin-bottom: 80px;
+}
+
+.download-section h2,
+.platforms-section-download h2,
+.requirements-section h2,
+.installation-section h2,
+.help-section h2 {
+  font-size: 2.2rem;
+  color: #1f2937;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.download-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.download-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border-color: #2563eb;
+}
+
+.download-icon {
+  /* margin-bottom: 20px; */
+  display: flex;
+  justify-content: center;
+  height: 120px;
+}
+.utm-wsl{
+  margin: 30px;
+}
+.download-card h3 {
+font-size: 24px;
+font-weight: 600;
+font-family: "montserrat", sans-serif;
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+.download-card p {
+font-size: 16px;
+font-weight: 300;
+font-family: "roboto", sans-serif; 
+ margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.download-info {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.download-info span {
+  font-size: 0.9rem;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.download-button {
+  width: 100%;
+  padding: 14px 28px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.3s ease;
+}
+
+.download-button:hover {
+  background: #1d4ed8;
+}
+
+.platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.platform-card-download {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.platform-card-download:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.platform-card-download h3 {
+  font-size: 1.3rem;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+.platform-card-download p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.platform-button {
+  padding: 10px 20px;
+  background: #f3f4f6;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.platform-button:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.requirements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.requirement-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border: 3px solid #e5e7eb;
+}
+
+.requirement-card.recommended {
+  border-color: #10b981;
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.requirement-card h3 {
+  font-size: 1.6rem;
+  color: #1f2937;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.requirement-card.recommended h3 {
+  color: #10b981;
+}
+
+.requirement-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.requirement-card li {
+  font-size: 1.1rem;
+  color: #4b5563;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+}
+
+.requirement-card li:last-child {
+  border-bottom: none;
+}
+
+.requirement-card li::before {
+  content: "✓";
+  color: #10b981;
+  font-weight: bold;
+  margin-right: 15px;
+  font-size: 1.2rem;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.step-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  position: relative;
+}
+
+.step-number {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 auto 20px;
+}
+
+.step-card h3 {
+  font-size: 1.3rem;
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+.step-card p {
+  font-size: 1rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.help-section {
+  text-align: center;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  padding: 60px 40px;
+  border-radius: 16px;
+}
+
+.help-section p {
+  font-size: 1.2rem;
+  color: #4b5563;
+  margin-bottom: 30px;
+}
+
+.help-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.help-btn {
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.help-btn.primary {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.help-btn.primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.help-btn.secondary {
+  background: white;
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+.help-btn.secondary:hover {
+  background: #eff6ff;
+  transform: translateY(-2px);
+}
+
+@media screen and (max-width: 768px) {
+  .hero-content-download h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content-download p {
+    font-size: 1.1rem;
+  }
+
+  .download-container {
+    padding: 40px 15px;
+  }
+
+  .download-section h2,
+  .platforms-section-download h2,
+  .requirements-section h2,
+  .installation-section h2,
+  .help-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .download-grid,
+  .platforms-grid,
+  .requirements-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .help-section {
+    padding: 40px 25px;
+  }
+
+  .help-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .help-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .get-psychy-hero {
+    padding: 100px 15px 60px;
+  }
+
+  .hero-content-download h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content-download p {
+    font-size: 1rem;
+  }
+
+  .download-card,
+  .platform-card-download,
+  .requirement-card,
+  .step-card {
+    padding: 25px 20px;
+  }
+
+  .download-section h2,
+  .platforms-section-download h2,
+  .requirements-section h2,
+  .installation-section h2,
+  .help-section h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .hero-content-download h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero-content-download p {
+    font-size: 0.95rem;
+  }
+
+  .download-section h2,
+  .platforms-section-download h2,
+  .requirements-section h2,
+  .installation-section h2,
+  .help-section h2 {
+    font-size: 1.4rem;
+  }
+}

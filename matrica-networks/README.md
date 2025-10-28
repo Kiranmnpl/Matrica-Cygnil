@@ -10,3 +10,15 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+####### Steps to run #######
+
+1. install and setup VScode
+2. open the file in vs code (clone the file from github)
+3. in integrated terminal change the directory by this command
+   -> cd MatricaNetworks/matrica-networks
+   OR right click on the folder name (matrica-networks) select -> open with integrated terminal
+4. run this command to install the dependencies
+   -> npm install
+5. run this command to run the file
+   -> npm run dev

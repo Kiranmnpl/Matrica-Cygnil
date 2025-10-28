@@ -1,0 +1,158 @@
+.page-icon{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* width: 100%; */
+}
+.psychy-overview-video{
+  border-radius: 15px;
+    height: 190px;
+  width: 300px;
+  object-fit: cover;
+  text-align: center;
+}
+.partners-tools-carousel {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+/* Wrapper with smooth scrolling & hidden scrollbar */
+.partners-carousel-wrapper {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+}
+
+.partners-carousel-wrapper::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.partners-carousel-track {
+  display: flex;
+  flex-wrap: nowrap;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* Individual tool card */
+.partners-tool-card {
+  /* show 4 items across by default */
+  flex: 0 0 calc(100% / 4);
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.partners-tool-card-img {
+  width: 100px !important;
+  height: 100px !important; 
+  object-fit: contain;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+.partners-tool-card-img:hover {
+  transform: scale(1.4);
+}
+.partners-tool-card-name {
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  color: #1b1c1d !important;
+}
+
+
+.faq-item {
+  background: #f9fafb;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #2563eb;
+}
+
+.faq-item h3 {
+  font-size: 1.3rem;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+.faq-item p {
+  font-size: 1.05rem;
+  color: #4b5563;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.faq-item code {
+  background: #e5e7eb;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: #1f2937;
+  font-size: 0.95rem;
+}
+
+
+@media screen and (max-width: 768px) {
+  .documentation-page {
+    padding: 90px 15px 40px;
+  }
+
+  .doc-content {
+    padding: 40px 25px;
+  }
+
+  .doc-content h1 {
+    font-size: 2rem;
+  }
+
+  .intro {
+    font-size: 1.1rem;
+  }
+
+  .doc-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .doc-section p,
+  .doc-section li {
+    font-size: 1rem;
+  }
+
+  .faq-item h3 {
+    font-size: 1.2rem;
+  }
+
+  .doc-overview {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .faq-item {
+    padding: 20px;
+  }
+
+  .faq-item h3 {
+    font-size: 1.1rem;
+  }
+
+  .faq-item p {
+    font-size: 0.95rem;
+  }
+}
+
+@media screen and (max-width: 350px) {
+
+  .faq-item h3 {
+    font-size: 1rem;
+  }
+}

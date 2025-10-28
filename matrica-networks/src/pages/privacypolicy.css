@@ -1,0 +1,39 @@
+.privacy-ctnr {
+  margin: 40px auto;
+  padding: 20px 60px;
+  text-align: justify;
+  line-height: 1.6;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4); 
+    max-width: 1000px;
+  background: #f2f5f7;
+  min-height: 100vh;
+}
+.privacy-ctnr h1 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 32px;
+}
+.privacy-ctnr h2 {
+  margin: 10px 0;
+  font-size: 24px;
+}
+.privacy-ctnr h3 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+.privacy-ctnr p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+.privacy-ctnr ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.privacy-ctnr li {
+  margin-bottom: 10px;
+  font-size: 18px;
+
+  line-height: 1.6;
+}
