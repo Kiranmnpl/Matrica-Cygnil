@@ -1,0 +1,75 @@
+Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?
+
+Check the render method of `Slot.SlotClone`.
+    at PhoneInput (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/phone-input.tsx:31:3)
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-2K77HOHX.js?v=736554f8:79:13
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-2K77HOHX.js?v=736554f8:56:13
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/form.tsx:129:9
+    at div
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/form.tsx:71:6
+    at Controller (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-4BFJKWC4.js?v=736554f8:298:35)
+    at FormField (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/form.tsx:32:6)
+    at form
+    at FormProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-4BFJKWC4.js?v=736554f8:102:11)
+    at div
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-AXMZZQ2X.js?v=736554f8:42:13
+    at Presence (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-BXK7QRYY.js?v=736554f8:24:11)
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=736554f8:173:13
+    at _c5 (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/tabs.tsx:72:12)
+    at div
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-AXMZZQ2X.js?v=736554f8:42:13
+    at Provider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-OXZDJRWN.js?v=736554f8:38:15)
+    at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=736554f8:51:7
+    at div
+    at div
+    at div
+    at div
+    at AuthPage (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/pages/auth-page.tsx:58:37)
+    at Route (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=736554f8:280:16)
+    at Switch (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=736554f8:336:17)
+    at Router
+    at ThemeProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/lib/theme-provider.tsx:25:3)
+    at AuthProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/hooks/use-auth.tsx:26:32)
+    at QueryClientProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=736554f8:2879:3)
+    at App
+    at AuthProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/hooks/use-auth.tsx?v=sU5qgFxb0jIF9CIRP4cyu:26:32)
+    at QueryClientProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=736554f8:2879:3)
+
+Check the render method of &#x60;Slot.SlotClone&#x60;.
+at PhoneInput (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/phone-input.tsx:31:3)
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-2K77HOHX.js?v=736554f8:79:13
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-2K77HOHX.js?v=736554f8:56:13
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/form.tsx:129:9
+at div
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/form.tsx:71:6
+at Controller (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-4BFJKWC4.js?v=736554f8:298:35)
+at FormField (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/form.tsx:32:6)
+at form
+at FormProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-4BFJKWC4.js?v=736554f8:102:11)
+at div
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-AXMZZQ2X.js?v=736554f8:42:13
+at Presence (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-BXK7QRYY.js?v=736554f8:24:11)
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=736554f8:173:13
+at _c5 (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/components/ui/tabs.tsx:72:12)
+at div
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-AXMZZQ2X.js?v=736554f8:42:13
+at Provider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-OXZDJRWN.js?v=736554f8:38:15)
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tabs.js?v=736554f8:51:7
+at div
+at div
+at div
+at div
+at AuthPage (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/pages/auth-page.tsx:58:37)
+at Route (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=736554f8:280:16)
+at Switch (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=736554f8:336:17)
+at Router
+at ThemeProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/lib/theme-provider.tsx:25:3)
+at AuthProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/hooks/use-auth.tsx:26:32)
+at QueryClientProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=736554f8:2879:3)
+at App
+at AuthProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/src/hooks/use-auth.tsx?v=sU5qgFxb0jIF9CIRP4cyu:26:32)
+at QueryClientProvider (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=736554f8:2879:3)
+at t.value (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:17465)
+at new t (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:12630)
+at t.value (https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:32766)
+at https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:34400

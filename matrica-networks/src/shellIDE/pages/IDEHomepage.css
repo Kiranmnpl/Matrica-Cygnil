@@ -1,0 +1,488 @@
+.IDE-homepage {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: #f2f5f7;
+  padding-top: 70px;
+}
+
+.IDE-hero-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #292828
+}
+
+.IDE-hero-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.IDE-hero-title {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  color: #b6fdff;
+  margin-bottom: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.IDE-hero-description {
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #f2f5f7;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.IDE-hero-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.IDE-btn {
+  padding: 1rem 2.5rem;
+  font-size: 20px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.IDE-btn-primary {
+  background-color: #b6fdff;
+  color: #1a1a1a;
+}
+
+.IDE-btn-primary:hover {
+  background-color: #b6fdff;
+  transform: translateY(-2px);
+}
+
+.IDE-btn-secondary {
+  background-color: transparent;
+  color: #f2f5f7;
+  border: 2px solid #b6fdff;
+}
+
+.IDE-btn-secondary:hover {
+  transform: translateY(-2px);
+}
+
+.IDE-hero-models {
+  margin-top: 3rem;
+}
+
+.IDE-models-title {
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: #f2f5f7;
+  margin-bottom: 1rem;
+}
+
+.IDE-models-badge {
+  color: #b6fdff;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+.IDE-models-list {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.IDE-model-tag {
+  background-color: rgba(55, 58, 61, 0.8);
+  padding: 0.75rem 1.25rem;
+  border-radius: 25px;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.IDE-features-section {
+  padding: 4rem 2rem;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.IDE-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.IDE-feature-card {
+  background-color: rgba(55, 58, 61, 0.8);
+  padding: 2rem;
+  border-radius: 12px;
+  border-top: 3px solid #b6fdff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.IDE-feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.IDE-feature-icon {
+  color: #b6fdff;
+  margin-bottom: 1.5rem;
+  display: flex;
+  gap: 10px;
+}
+
+.IDE-feature-title {
+  margin-bottom: 1rem;
+  color: #f2f5f7;
+  font-size: 24px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+}
+
+.IDE-feature-description {
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #f2f5f7;
+}
+
+.IDE-news-section {
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-section-title {
+  font-size: 48px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #f2f5f7;
+}
+
+.title-highlight {
+  color: #b6fdff;
+}
+
+.IDE-section-subtitle {
+  text-align: center;
+  color: #f2f5f7;
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  margin-bottom: 3rem;
+}
+
+.IDE-news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.IDE-news-card {
+    background-color: rgba(55, 58, 61, 0.8);
+  padding: 2rem;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.IDE-news-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border: 1px solid #b6fdff;
+}
+
+.IDE-news-title {
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #f2f5f7;
+  line-height: 1.4;
+}
+
+.IDE-news-description {
+  font-size: 16px;
+    font-family: "Roboto", sans-serif;
+  line-height: 1.7;
+  color: #f2f5f7;
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+}
+
+.IDE-news-date {
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  color: #b6fdff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.IDE-date-icon {
+  font-size: 16px;
+}
+
+.IDE-editors-section {
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-editors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.IDE-editor-card {
+  background-color: rgba(55, 58, 61, 0.8);
+  padding: 2rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.IDE-editor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border: 1px solid #b6fdff;
+}
+
+.IDE-editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.IDE-editor-name {
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  color: #f2f5f7;
+}
+
+.IDE-editor-link {
+  color: #b6fdff;
+  transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.IDE-editor-link:hover {
+  transform: scale(1.6);
+}
+
+.IDE-editor-description {
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.6;
+  color: #f2f5f7;
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+  min-height: 60px;
+}
+
+.IDE-editor-pricing {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.IDE-pricing-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  color: #f2f5f7;
+  font-weight: 500;
+}
+
+.IDE-pricing-price.highlight {
+  color: #b6fdff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.IDE-faq-section {
+  padding: 4rem 2rem 6rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.IDE-faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.IDE-faq-item {
+  background-color: rgba(55, 58, 61, 0.8);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.IDE-faq-item:hover {
+  border-color: #b6fdff;
+}
+
+.IDE-faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 1.5rem 2rem;
+  background: transparent;
+  border: none;
+  color: #f2f5f7;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  display: flex;
+  gap: 0.75rem;
+  transition: background-color 0.3s ease;
+}
+
+.IDE-faq-question:hover {
+  /* background: rgba(45, 55, 72, 0.5); */
+}
+
+.IDE-faq-question.active {
+  background: rgba(83, 86, 90, 0.5);
+}
+
+.IDE-faq-q {
+  color: #b6fdff;
+}
+
+.IDE-faq-answer {
+  padding: 1rem 4rem;
+  color: #f2f5f7;
+  font-weight: 300;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.7;
+  font-size: 16px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .IDE-hero-title {
+    font-size: 2rem;
+  }
+
+  .IDE-hero-description {
+    font-size: 1rem;
+  }
+
+  .IDE-hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .IDE-btn {
+    width: 100%;
+    max-width: 300px;
+    font-size: 16px;
+  }
+.IDE-models-title {
+  font-size: 16px;
+}
+
+.IDE-models-badge {
+  font-size: 16px;
+}
+.IDE-model-tag {
+    font-size: 14px;
+}
+  .IDE-models-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .IDE-features-grid,
+  .IDE-news-grid,
+  .IDE-editors-grid {
+    grid-template-columns: 1fr;
+  }
+.IDE-feature-title {
+  font-size: 20px;
+}
+
+.IDE-feature-description {
+  font-size: 16px;
+}
+  .IDE-section-title {
+    font-size: 2rem;
+  }
+
+  .IDE-section-subtitle {
+    font-size: 18px;
+  }
+  .IDE-news-title {
+  font-size: 16px;
+  }
+.IDE-news-description {
+  font-size: 14px;
+}
+.IDE-news-date {
+  font-size: 14px;
+}
+.IDE-editor-name {
+  font-size: 16px;
+}
+.IDE-editor-description {
+  font-size: 12px;
+}
+.IDE-pricing-row {
+    font-size: 12px;
+}
+  .IDE-faq-question {
+    font-size: 14px;
+    padding: 1.25rem 1.5rem;
+  }
+
+  .IDE-faq-answer {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .IDE-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .IDE-news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .IDE-editors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

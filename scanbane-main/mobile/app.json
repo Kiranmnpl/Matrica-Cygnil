@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Cygnil Mobile",
+    "slug": "cygnil-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3b82f6"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to scan QR codes and documents.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photos to scan for hidden threats.",
+        "NSMicrophoneUsageDescription": "This app needs microphone access for audio analysis."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "RECEIVE_SMS",
+        "READ_SMS",
+        "READ_CALL_LOG",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "MANAGE_EXTERNAL_STORAGE",
+        "PACKAGE_USAGE_STATS",
+        "SYSTEM_ALERT_WINDOW",
+        "FOREGROUND_SERVICE",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "apiBaseUrl": "https://e92f8106-f05c-4ca9-825f-555f566f6705-00-3hmu6u99hu1yo.spock.replit.dev"
+    },
+    "plugins": [
+      "expo-document-picker",
+      "expo-file-system",
+      "expo-image-picker",
+      "expo-media-library",
+      "expo-secure-store"
+    ]
+  }
+}

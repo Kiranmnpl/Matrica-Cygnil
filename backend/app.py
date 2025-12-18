@@ -4,6 +4,7 @@ import json
 import ssl
 import sqlite3
 import logging
+import time
 from datetime import datetime
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import urlparse, parse_qs
@@ -294,11 +295,219 @@ class MatricaHandler(BaseHTTPRequestHandler):
             self.wfile.write(
                 json.dumps({"status": "error", "detail": str(exc)}).encode("utf-8")
             )
+
+            #========================BLOGS AND NEWSLETTERS=====================================#
+
+
+#Import urlscraping module for newsletters
+#from urlscraping import scrape_to_pdf_and_html, OUTPUT_DIR
+try:
+    from urlscraping import scrape_to_pdf_and_html, OUTPUT_DIR
+except Exception:
+    logging.warning("urlscraping.scrape_to_pdf_and_html not available; newsletter send disabled")
+    scrape_to_pdf_and_html = None
+    OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "newsletter_outputs")
+
+#Add newsletter subscribers to the database
+
+def add_newsletter_table():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.execute(""" 
+            CREATE TABLE IF NOT EXISTS newsletter_subscribers (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                email TEXT UNIQUE NOT NULL,
+                subscribed_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )
+        """)
+        conn.commit()
+
+add_newsletter_table()
+
+def send_email_message(msg: EmailMessage) -> None:
+    if not SMTP_USERNAME or not SMTP_PASSWORD:
+        logging.warning("SMTP not configured; skipping send_email_message")
+        return
+    if SMTP_PORT == 465:
+        ctx = ssl.create_default_context()
+        with smtplib.SMTP_SSL(SMTP_SERVER, SMTP_PORT, context=ctx) as smtp:
+            smtp.login(SMTP_USERNAME, SMTP_PASSWORD)
+            smtp.send_message(msg)
+    else:
+        with smtplib.SMTP(SMTP_SERVER, SMTP_PORT) as smtp:
+            smtp.ehlo()
+            smtp.starttls(context=ssl.create_default_context())
+            smtp.login(SMTP_USERNAME, SMTP_PASSWORD)
+            smtp.send_message(msg)
+#Extend handler to add newsletter subscription endpoint
+class MatricaNewsletterHandler(MatricaHandler):
+
+    # legacy commented implementation retained for reference
+    # def handle_newsletter_subscribe(self):
+    #     try:
+    #         length = int(self.headers.get("Content-Length", 0))
+    #         data = json.loads(self.rfile.read(length or 0) or "{}")
+    #         email = (data.get("email", "") or "").strip()
+    #         if not email or "@" not in email:
+    #             raise ValueError("Valid email required")
+    #         with sqlite3.connect(DB_PATH) as conn:
+    #             conn.execute("INSERT OR IGNORE INTO newsletter_subscribers (email) VALUES (?)", (email,))
+    #             conn.commit()
+    #
+    #         # send confirmation email (optional)
+    #         try:
+    #             msg = EmailMessage()
+    #             msg["From"] = FROM_EMAIL
+    #             msg["To"] = email
+    #             msg["Subject"] = "Subscribed to Matrica Newsletter"
+    #             msg.set_content("Thanks for subscribing! You'll receive our updates soon.\n\n— Matrica Networks")
+    #             send_email_message(msg)
+    #         except Exception as e:
+    #             logging.warning("Failed to send confirmation email: %s", e)
+    #
+    #         self._set_cors()
+    #         self.wfile.write(json.dumps({"status": "subscribed", "email": email}).encode())
+    #     except Exception as e:
+    #         self._set_cors(400)
+    #         self.wfile.write(json.dumps({"error": str(e)}).encode())
+
+    def handle_newsletter_subscribe(self):
+        try:
+            logging.info("📩 Received /newsletter/subscribe request")
+
+            length = int(self.headers.get("Content-Length", 0))
+            data = json.loads(self.rfile.read(length or 0) or "{}")
+
+            email = (data.get("email", "") or "").strip()
+            logging.info(f"➡️ Payload email received: {email}")
+
+            if not email or "@" not in email:
+                logging.error("❌ Invalid email submitted")
+                raise ValueError("Valid email required")
+
+            # Insert into DB
+            with sqlite3.connect(DB_PATH) as conn:
+                conn.execute(
+                    "INSERT OR IGNORE INTO newsletter_subscribers (email) VALUES (?)",
+                    (email,)
+                )
+                conn.commit()
+
+            logging.info(f"🗂 Subscriber saved to database: {email}")
+
+            # Send confirmation email
+            try:
+                msg = EmailMessage()
+                msg["From"] = FROM_EMAIL
+                msg["To"] = email
+                msg["Subject"] = "Subscribed to Matrica Newsletter"
+                msg.set_content("Thanks for subscribing! You'll receive our updates soon.\n\n— Matrica Networks")
+
+                logging.info(f"📨 Sending confirmation email to {email}")
+                send_email_message(msg)
+            except Exception as e:
+                logging.warning(f"⚠️ Failed to send confirmation email: {e}")
+
+            logging.info("✅ Newsletter subscription completed successfully")
+
+            self._set_cors()
+            self.wfile.write(json.dumps({"status": "subscribed", "email": email}).encode())
+
+        except Exception as e:
+            logging.error(f"❌ Error in newsletter subscription: {e}")
+            self._set_cors(400)
+            self.wfile.write(json.dumps({"error": str(e)}).encode())
+
+
+    def handle_newsletter_send(self):
+        try:
+            if scrape_to_pdf_and_html is None:
+                raise RuntimeError("Newsletter generator not available (urlscraping)")
+
+            length = int(self.headers.get("Content-Length", 0))
+            data = json.loads(self.rfile.read(length or 0) or "{}")
+            url = (data.get("url", "") or "").strip()
+            if not url.startswith(("http://", "https://")):
+                raise ValueError("Valid URL required")
+
+            html_path, pdf_path = scrape_to_pdf_and_html(url)
+            if not html_path or not pdf_path:
+                raise RuntimeError("Failed to generate newsletter files")
+
+            with sqlite3.connect(DB_PATH) as conn:
+                subs = [r[0] for r in conn.execute("SELECT email FROM newsletter_subscribers").fetchall()]
+
+            if not subs:
+                raise ValueError("No subscribers")
+
+            subject = f"Matrica Newsletter • {datetime.now().strftime('%b %d, %Y')}"
+            html_body = open(html_path, "r", encoding="utf-8").read()
+
+            sent = 0
+            for email in subs:
+                try:
+                    msg = EmailMessage()
+                    msg["Subject"] = subject
+                    msg["From"] = FROM_EMAIL
+                    msg["To"] = email
+                    msg.add_alternative(html_body, subtype="html")
+                    # attach PDF correctly
+                    with open(pdf_path, "rb") as f:
+                        pdf_data = f.read()
+                        msg.add_attachment(pdf_data, maintype="application", subtype="pdf", filename=os.path.basename(pdf_path))
+                    send_email_message(msg)
+                    sent += 1
+                    time.sleep(1)
+                except Exception as e:
+                    logging.warning("Failed to send to %s: %s", email, e)
+
+            self._set_cors()
+            self.wfile.write(json.dumps({"status": "sent", "sent_to": sent, "total": len(subs)}).encode())
+        except Exception as e:
+            logging.exception("Newsletter send failed")
+            self._set_cors(500)
+            self.wfile.write(json.dumps({"error": str(e)}).encode())
+
+
+    def handle_newsletter_list(self):
+        try:
+            with sqlite3.connect(DB_PATH) as conn:
+                conn.row_factory = sqlite3.Row
+                rows = conn.execute("SELECT email, subscribed_at FROM newsletter_subscribers ORDER BY subscribed_at DESC").fetchall()
+                self._set_cors()
+                self.wfile.write(json.dumps({"subscribers": [dict(r) for r in rows]}).encode())
+        except Exception as e:
+            self._set_cors(500)
+            self.wfile.write(json.dumps({"error": str(e)}).encode())
+
+    def do_GET(self):
+        parsed = urlparse(self.path)
+        path = parsed.path
+        if path in ("/contacts", "/search"):
+            return super().do_GET()
+        if path == "/newsletter/subscribers":
+            return self.handle_newsletter_list()
+        self._set_cors(404)
+        self.wfile.write(json.dumps({"error": "not found"}).encode())
+
+    def do_POST(self):
+        parsed = urlparse(self.path)
+        path = parsed.path
+        if path in ("/submit", "/contact"):
+            return super().do_POST()
+        if path == "/newsletter/subscribe":
+            return self.handle_newsletter_subscribe()
+        if path == "/newsletter/send":
+            return self.handle_newsletter_send()
+        self._set_cors(404)
+        self.wfile.write(json.dumps({"error": "not found"}).encode())
+        self.wfile.write(json.dumps({"error": "not found"}).encode())
+
         
 def run_server():
     server_address = ("", PORT)
     logging.info("Starting Matrica server on port %s", PORT)
-    httpd = HTTPServer(server_address, MatricaHandler)
+    # Use MatricaNewsletterHandler (subclass) so newsletter endpoints are available
+    httpd = HTTPServer(server_address, MatricaNewsletterHandler)
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:

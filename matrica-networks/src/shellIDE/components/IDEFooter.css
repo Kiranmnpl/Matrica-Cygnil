@@ -1,0 +1,113 @@
+.IDE-footer {
+  background-color: #1a1a1a;
+  padding: 3rem 2rem 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.IDE-footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.IDE-footer-left {
+  flex: 1;
+}
+
+.IDE-footer-copyright {
+  color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  margin-bottom: 0.5rem;
+}
+
+.IDE-footer-email {
+ color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  margin-bottom: 1rem;
+}
+
+.IDE-footer-disclaimer {
+   color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 450px;
+}
+
+.IDE-footer-right {
+  display: flex;
+  gap: 10rem;
+}
+
+.IDE-footer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.IDE-footer-heading {
+   color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.IDE-footer-link {
+ color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.IDE-footer-link:hover {
+ text-decoration: underline;
+
+}
+
+@media (max-width: 768px) {
+  .IDE-footer {
+    padding: 2rem 1rem;
+  }
+
+  .IDE-footer-container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .IDE-footer-right {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .IDE-footer-copyright {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.IDE-footer-email {
+  font-size: 16px;
+}
+
+.IDE-footer-disclaimer {
+  font-size: 16px;
+    max-width: 100%;
+}
+.IDE-footer-heading {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.IDE-footer-link {
+  font-size: 16px;
+}
+
+}

@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+
+.privacy-container {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(145deg, #e6f0fa 0%, #c3dafe 100%);
+  color: #1a1a1a;
+  min-height: 100vh;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.privacy-nav {
+  text-align: center;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.privacy-nav a {
+  color: #2563eb;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.privacy-nav a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+.privacy-header {
+  text-align: center;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.privacy-header h1 {
+  font-size: 2.6em;
+  color: #1e40af;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.privacy-section {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.privacy-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.privacy-section h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.9em;
+  color: #1e40af;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 8px;
+  user-select: none;
+}
+
+.privacy-section h2::after {
+  content: "▼";
+  font-size: 0.8em;
+  transition: transform 0.3s ease;
+}
+
+.privacy-section.collapsed h2::after {
+  transform: rotate(180deg);
+}
+
+.privacy-section .content {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  max-height: 1000px;
+  opacity: 1;
+  overflow: hidden;
+}
+
+.privacy-section.collapsed .content {
+  max-height: 0;
+  opacity: 0;
+}
+
+.privacy-footer {
+  text-align: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  font-size: 0.9em;
+  color: #334155;
+  margin-top: 40px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .privacy-header h1 {
+    font-size: 2.2em;
+  }
+
+  .privacy-section h2 {
+    font-size: 1.6em;
+  }
+
+  .privacy-nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+}

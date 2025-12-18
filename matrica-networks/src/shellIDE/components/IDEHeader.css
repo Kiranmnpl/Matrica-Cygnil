@@ -1,0 +1,113 @@
+.IDE-navbar {
+  background-color: #1a1a1a;
+  padding: 1rem 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.IDE-navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.IDE-navbar-logo {
+  /* font-size: 1.5rem;
+  font-weight: 700; */
+}
+
+.IDE-logo-text {
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.IDE-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.IDE-navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.IDE-nav-link {
+    color: #f2f5f7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.IDE-nav-link:hover {
+  color: #1a1a1a;
+  background-color: #b6fdff;
+}
+
+.language-selector {
+  color: #e0e0e0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.IDE-dropdown-arrow {
+  font-size: 0.7rem;
+}
+
+@media (max-width: 768px) {
+  .IDE-navbar {
+    padding: 1rem;
+  }
+
+  .IDE-menu-toggle {
+    display: block;
+  }
+
+  .IDE-navbar-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #1a1a1aab;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: none;
+  }
+.IDE-nav-link:hover {
+  color: inherit !important;
+    background-color: transparent !important;
+}
+  .IDE-navbar-menu.active {
+    display: flex;
+  }
+.IDE-logo-text {
+  font-weight: 600;
+  font-size: 24px;
+}
+  .IDE-nav-link {
+    padding: 0.5rem 0;
+    width: 100%;
+    font-size: 16px;
+  }
+}

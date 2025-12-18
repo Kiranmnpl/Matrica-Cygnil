@@ -1,0 +1,49 @@
+.Browserprivacy-ctnr {
+  margin: 0px auto;
+  padding: 20px 60px;
+  text-align: justify;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px var(--shadow-color);
+  max-width: 1000px;
+  background: var(--bg-secondary);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+.Browserprivacypolicy-ctnr{
+  background-color: var(--bg-secondary);
+  padding: 100px;
+}
+.Browserprivacy-ctnr h1 {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 32px;
+  color: var(--text-primary);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.Browserprivacy-ctnr h2 {
+  line-height: 1.4;
+  margin: 20px 0;
+  font-size: 24px;
+  color: var(--text-primary);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.Browserprivacy-ctnr h3 {
+  margin: 40px 0 0;
+  font-size: 18px;
+  color: var(--text-primary);
+  font-family: "Roboto", sans-serif;
+  font-weight: 800;
+}
+
+.Browserprivacy-ctnr p {
+  margin: 15px 0;
+  line-height: 1.6;
+  font-size: 18px;
+  color: var(--text-primary);
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}

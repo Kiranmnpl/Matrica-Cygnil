@@ -569,10 +569,7 @@ font-size: 16px;
 .psychy-desktop-text p,h4,ul{
   text-align: left;
 }
-  .psychy-footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-  }
+
 }
 
 @media screen and (max-width: 480px) {
@@ -614,13 +611,8 @@ font-size: 16px;
   .psychy-desktop-header {
     font-size: 1.7rem;
   }
-
-  .psychy-footer-grid {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
 }
-
+/* 
 @media screen and (max-width: 350px) {
   .psychy-hero-container {
        height: auto;
@@ -661,4 +653,4 @@ font-size: 16px;
   .psychy-desktop-title h3 {
     font-size: 1.2rem;
   }
-}
+} */

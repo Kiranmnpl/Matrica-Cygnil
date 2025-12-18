@@ -1,0 +1,73 @@
+
+.psychy-footer {
+  background: #000;
+  color: #fff;
+  padding: 60px 20px 20px;
+}
+
+.psychy-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.psychy-footer h4 {
+  margin-bottom: 20px;
+  font-size: 18px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  
+}
+
+.psychy-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.psychy-footer li {
+  margin-bottom: 10px;
+  font-size: 14px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 300;
+}
+
+.psychy-footer a {
+  color: #ddd;
+  text-decoration: none;
+  /* font-size: 0.9rem; */
+  transition: color 0.3s ease;
+}
+
+.psychy-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.psychy-copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+font-size: 16px;
+    font-family: "Roboto", sans-serif;
+  font-weight: 400;  color: #aaa;
+  margin: 0;
+}
+
+
+@media screen and (max-width: 768px) {
+      .psychy-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+
+  .psychy-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}

@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+.eula-container {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(145deg, #e6f0fa 0%, #c3dafe 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Navigation */
+.eula-nav {
+  text-align: center;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+.eula-nav a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+.eula-nav a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+/* Header */
+.eula-header {
+  text-align: center;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+  animation: fadeIn 1s ease-in-out;
+}
+.eula-header h1 {
+  font-size: 3em;
+  color: #1e40af;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+.eula-header p {
+  font-size: 1.1em;
+  color: #334155;
+  margin: 6px 0;
+}
+
+/* Sections */
+.eula-section {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.eula-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+.eula-section h2 {
+  font-size: 1.9em;
+  color: #1e40af;
+  margin-bottom: 15px;
+  font-weight: 600;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+}
+.eula-section h2::after {
+  content: '▼';
+  font-size: 0.8em;
+  transition: transform 0.3s ease;
+}
+.eula-section.collapsed h2::after {
+  transform: rotate(180deg);
+}
+
+.eula-section .content {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  max-height: 1000px;
+  opacity: 1;
+  overflow: hidden;
+}
+.eula-section.collapsed .content {
+  max-height: 0;
+  opacity: 0;
+}
+
+.eula-section p,
+.eula-section ul li {
+  font-size: 1em;
+  color: #334155;
+  margin-bottom: 15px;
+}
+.eula-section ul {
+  padding-left: 25px;
+}
+
+/* Footer */
+.eula-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-size: 0.9em;
+  color: #334155;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .eula-header h1 { font-size: 2.2em; }
+  .eula-section h2 { font-size: 1.6em; }
+  .eula-section p, .eula-section ul li { font-size: 0.9em; }
+}

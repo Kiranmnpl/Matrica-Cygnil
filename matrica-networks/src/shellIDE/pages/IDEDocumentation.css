@@ -1,0 +1,345 @@
+.IDE-documentation-page {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: white;
+  padding-top: 70px;
+}
+
+.IDE-documentation-container {
+  display: flex;
+  max-width: 1600px;
+  margin: 0 auto;
+  height: calc(100vh - 80px);
+  position: relative;
+}
+
+.IDE-sidebar-toggle {
+  display: none;
+  position: fixed;
+  top: 90px;
+  left: 20px;
+  z-index: 999;
+  background: #b6fdff;
+  border: none;
+  color: #1a1a1a;
+  padding: 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.IDE-sidebar-toggle:hover {
+  background: #93f0f3;
+}
+
+.IDE-documentation-sidebar {
+  width: 350px;
+    background-color: rgb(53, 54, 54);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  overflow-y: auto;
+  padding: 2rem 0;
+  scrollbar-width: thin;
+  scrollbar-color: #b6fdff transparent;
+}
+
+.IDE-documentation-sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.IDE-documentation-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.IDE-documentation-sidebar::-webkit-scrollbar-thumb {
+  background: #b6fdff;
+  border-radius: 4px;
+}
+
+.IDE-documentation-sidebar::-webkit-scrollbar-thumb:hover {
+  background: #93f0f3;
+}
+
+.IDE-documentation-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.IDE-doc-section {
+  margin-bottom: 0;
+}
+
+.IDE-section-title {
+  font-size: 20px;
+  text-align: left;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  color: #f2f5f7;
+  letter-spacing: 1.5px;
+  margin: 1.5rem 2rem 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(182, 253, 255, 0.685);
+}
+
+.IDE-section-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.IDE-section-items li {
+  margin: 0;
+}
+
+.IDE-doc-item {
+  width: 100%;
+  text-align: left;
+  padding: 1rem 2rem;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  color: #f2f5f7;  
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: block;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+
+.IDE-doc-item:hover {
+  background: #dfdfdfb6;
+  color: #1a1a1a;
+    font-weight: 600;
+
+}
+
+.IDE-doc-item.active {
+  background: #b6fdff;
+  color: #1a1a1a;
+  font-weight: 600;
+  border-left: 5px solid #929292;
+  padding-left: calc(2rem - 3px);
+}
+
+.IDE-documentation-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 3rem;
+  scrollbar-width: thin;
+  scrollbar-color: #b6fdff transparent;
+}
+
+.IDE-documentation-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.IDE-documentation-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.IDE-documentation-content::-webkit-scrollbar-thumb {
+  background: #b6fdff;
+  border-radius: 4px;
+}
+
+.IDE-documentation-content::-webkit-scrollbar-thumb:hover {
+  background: #b6fdff;
+}
+
+.IDE-content-article h1 {
+  font-size: 38px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  color: #f2f5f7;
+  line-height: 1.2;
+}
+
+.IDE-article-body {
+  max-width: 800px;
+}
+
+.IDE-content-paragraph {
+  font-size: 24px;
+  line-height: 1.8;
+  font-weight: 300;
+  font-family: "Roboto", sans-serif;
+  margin-bottom: 1.5rem;
+  color: #f2f5f7;
+}
+
+.IDE-content-list {
+  margin: 1.5rem 0;
+  padding-left: 2rem;
+}
+
+.IDE-content-list li {
+  margin-bottom: 0.75rem;
+   font-size: 20px;
+  line-height: 1.8;
+  font-weight: 300;
+  color: #f2f5f7;
+  line-height: 1.7;
+  font-family: "Roboto", sans-serif;
+}
+
+.IDE-content-list li strong {
+  color: #b6fdff;
+}
+
+.IDE-no-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 20px;
+}
+
+/* @media (max-width: 1024px) {
+  .IDE-documentation-container {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .IDE-documentation-sidebar {
+    width: 100%;
+    max-height: 400px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .IDE-documentation-content {
+    padding: 2rem;
+  }
+
+  .IDE-content-article h1 {
+    font-size: 2rem;
+  }
+} */
+
+@media (max-width: 768px) {
+  .IDE-sidebar-toggle {
+    display: block;
+  }
+
+  .IDE-documentation-container {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .IDE-documentation-sidebar {
+    position: fixed;
+    top: 80px;
+    left: -350px;
+    width: 350px;
+    height: calc(100vh - 80px);
+    max-height: none;
+    z-index: 998;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: none;
+    transition: left 0.3s ease;
+    background-color: rgb(53, 54, 54);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.5);
+  }
+
+  .IDE-documentation-sidebar.open {
+    left: 0;
+  }
+
+  .IDE-documentation-content {
+    padding: 2rem 1.5rem;
+    padding-top: 80px;
+    margin-left: 0;
+  }
+
+  .IDE-content-article h1 {
+    font-size: 32px;
+    margin-bottom: 1.5rem;
+  }
+
+  .IDE-content-paragraph {
+    font-size: 20px;
+  }
+
+  .IDE-section-title {
+    margin: 2rem 2rem 0.75rem;
+    font-size: 16px;
+  }
+
+.IDE-content-list li {
+   font-size: 16px;
+}
+  .IDE-doc-item {
+    padding: 0.875rem 2rem;
+    font-size: 14px
+  }
+}
+
+@media (max-width: 480px) {
+  .IDE-documentation-page {
+    padding-top: 60px;
+  }
+
+  .IDE-documentation-container {
+    height: auto;
+  }
+
+  .IDE-documentation-sidebar {
+    top: 60px;
+    height: calc(100vh - 60px);
+    width: 60%;
+    left: -100%;
+  }
+
+  .IDE-sidebar-toggle {
+    top: 80px;
+    left: 10px;
+    padding: 0.6rem;
+    
+  }
+
+  .IDE-documentation-content {
+    padding: 1.5rem 1rem;
+    padding-top: 80px;
+  }
+
+  .IDE-content-article h1 {
+    font-size: 28px;
+    margin-bottom: 1rem;
+  }
+
+  .IDE-content-paragraph {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+
+  .IDE-content-list {
+    padding-left: 1.5rem;
+  }
+
+  .IDE-content-list li {
+    margin-bottom: 0.5rem;
+    font-size: 14px;
+  }
+
+  .IDE-section-title {
+    font-size: 14px;
+    margin: 2rem 1.5rem 0.5rem;
+  }
+
+  .IDE-sidebar-header {
+    padding: 0 1.5rem 1.5rem;
+  }
+
+  .IDE-sidebar-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .IDE-doc-item {
+    padding: 0.75rem 1.5rem;
+    font-size: 12px;
+  }
+}

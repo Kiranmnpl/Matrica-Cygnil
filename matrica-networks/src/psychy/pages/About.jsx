@@ -34,7 +34,7 @@ const About = () => {
         const track = trackRef.current;
         if (!track) return;
 
-        const loopTools = [...tools, ...tools.slice(0, 4)];
+        // const loopTools = [...tools, ...tools.slice(0, 4)];
         let currentIndex = 0;
         const visibleCount = 4;
         const toolWidth = 100 / visibleCount;

@@ -1,0 +1,98 @@
+:root[data-theme="dark"] {
+  /* Backgrounds */
+  --bg-primary: #101010;
+  --bg-secondary: #1a1a1a;
+  --bg-tertiary: #1d1d1d;
+  --bg-card: #636363;
+  --bg-navbar: rgba(18, 18, 20, 0.74);
+  --bg-footer-gradient: #1a1a1a;
+
+  /* Text Colors */
+  --text-primary: #f2f5f7;
+  --text-secondary: #ffffff;
+  --text-accent: #C2DAFF;
+  --text-button: #1a1a1a;
+  --text-muted: #7e7c7c;
+
+  /* Accent Colors */
+  --accent-cyan: #b6fdff;
+  --accent-cyan-hover: #95e8f0;
+  --accent-cyan-light: #aafcff;
+  --accent-green: #a3ffa3;
+
+  /* Gradients & Glows */
+  --glow-purple: #C859F0;
+  --glow-blue: #5989F0;
+  --gradient-start: #243380;
+  --gradient-end: #405be6;
+
+  /* Borders & Shadows */
+  --border-primary: #f2f5f7;
+  --border-gradient-start: #c4bfff;
+  --border-gradient-end: #666666;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --shadow-glow: rgba(220, 174, 247, 0.26);
+
+  /* Form Elements */
+  --input-bg: #d9d9d9;
+  --dropdown-bg: #c0c0c0;
+  --info-logo-bg: #d9d9d9;
+
+  /* Card & Tool Colors */
+  --card-border-start: #666666;
+  --card-border-end: #000000;
+  --card-bg: transparent;
+  --service-card-bg: #1a1a1a;
+}
+
+:root[data-theme="light"] {
+  /* Backgrounds */
+  --bg-primary: #f5f5f7;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #fafafa;
+  --bg-card: #e8e8e8;
+  --bg-navbar: rgba(255, 255, 255, 0.85);
+  --bg-footer-gradient: #f0f0f2;
+
+  /* Text Colors */
+  --text-primary: #1a1a1a;
+  --text-secondary: #2c2c2c;
+  --text-accent: #2563eb;
+  --text-button: #ffffff;
+  --text-muted: #666666;
+
+  /* Accent Colors */
+  --accent-cyan: #0ea5e9;
+  --accent-cyan-hover: #0284c7;
+  --accent-cyan-light: #38bdf8;
+  --accent-green: #22c55e;
+
+  /* Gradients & Glows */
+  --glow-purple: #a78bfa;
+  --glow-blue: #60a5fa;
+  --gradient-start: #3b82f6;
+  --gradient-end: #6366f1;
+
+  /* Borders & Shadows */
+  --border-primary: #d1d5db;
+  --border-gradient-start: #c7d2fe;
+  --border-gradient-end: #cbd5e1;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --shadow-glow: rgba(59, 130, 246, 0.15);
+
+  /* Form Elements */
+  --input-bg: #ffffff;
+  --dropdown-bg: #f9fafb;
+  --info-logo-bg: #e5e7eb;
+
+  /* Card & Tool Colors */
+  --card-border-start: #cbd5e1;
+  --card-border-end: #e2e8f0;
+  --card-bg: #ffffff;
+  --service-card-bg: #ffffff;
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}

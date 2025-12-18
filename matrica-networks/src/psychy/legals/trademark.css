@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+.trademark-container {
+   max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  flex: 1;
+}
+
+/* ---------- NAV ---------- */
+.cookie-nav {
+  text-align: center;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+.cookie-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  flex: 1;
+}
+
+/* ---------- NAV ---------- */
+.cookie-nav {
+  text-align: center;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* NAV */
+.trademark-nav {
+  text-align: center;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+.trademark-nav a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+.trademark-nav a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+/* HEADER */
+.trademark-header {
+  text-align: center;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+  animation: fadeIn 1s ease-in-out;
+}
+.trademark-header h1 {
+  font-size: 3em;
+  color: #1e40af;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+.trademark-header p {
+  font-size: 1.1em;
+  color: #334155;
+  margin: 6px 0;
+}
+
+/* SECTION */
+.trademark-section {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.trademark-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+.trademark-section h2 {
+  font-size: 1.9em;
+  color: #1e40af;
+  margin-bottom: 15px;
+  font-weight: 600;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+}
+.trademark-section h2::after {
+  content: '▼';
+  font-size: 0.8em;
+  transition: transform 0.3s ease;
+}
+.trademark-section.collapsed h2::after {
+  transform: rotate(180deg);
+}
+.trademark-section .content {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  max-height: 1000px;
+  opacity: 1;
+  overflow: hidden;
+}
+.trademark-section.collapsed .content {
+  max-height: 0;
+  opacity: 0;
+}
+
+/* CONTACT */
+.trademark-section .contact {
+  background: #f0f9ff;
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-family: monospace;
+  font-size: 1.1em;
+  color: #0c4a6e;
+  border-left: 4px solid #0ea5e9;
+}
+
+/* FOOTER */
+.trademark-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-size: 0.9em;
+  color: #334155;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .trademark-header h1 { font-size: 2.2em; }
+  .trademark-section h2 { font-size: 1.6em; }
+  .trademark-section p,
+  .trademark-section li { font-size: 0.9em; }
+}

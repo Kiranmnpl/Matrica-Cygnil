@@ -1,0 +1,422 @@
+.cost-ctnr {
+  background-color: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.costings-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+  height: 540px;
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+  border-bottom-left-radius: 180px;
+  box-shadow: 0 4px 20px rgba(195, 161, 255, 0.25);
+  overflow: hidden;
+  border: 3px solid transparent;
+}
+
+.costings-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 75%;
+  margin-top: 40px;
+}
+
+.costings-link a {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.costings-link a span {
+  color: var(--text-primary);
+  opacity: 40%;
+}
+
+.costings-link a:hover {
+  text-decoration: underline;
+}
+
+.costings-div h1 {
+  color: var(--text-primary);
+  font-family: "Montserrat", sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  text-align: center;
+  margin: 60px;
+}
+
+.get-quote-btn {
+  border: none;
+  background-color: var(--accent-cyan);
+  color: var(--text-button);
+  padding: 12px 24px;
+  border-radius: 28px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.cost-ctnr::before,
+.cost-ctnr::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.cost-ctnr::after {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, var(--glow-purple) 0%, transparent 70%);
+  top: 100px;
+  right: -200px;
+  filter: blur(288.6px);
+  transform: translateY(-50%);
+}
+
+.cost-ctnr::before {
+  width: 600px;
+  height: 600px;
+  top: 28%;
+  left: -220px;
+  filter: blur(128.6px);
+  background: radial-gradient(circle, var(--glow-blue) 0%, transparent 70%);
+}
+
+.costings-section {
+  width: 85%;
+  margin: 60px auto;
+  padding: 40px 20px;
+  border-radius: 20px;
+  background-color: var(--bg-secondary);
+  backdrop-filter: blur(12px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.05), 0 10px 20px var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.costings-section h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.costings-card-section {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.costings-card1,
+.costings-card2,
+.costings-card3 {
+  flex: 1 1 30%;
+  min-width: 300px;
+  max-width: 360px;
+  border-radius: 20px;
+  padding: 30px;
+  background: linear-gradient(var(--bg-secondary), var(--bg-secondary)) padding-box,
+    linear-gradient(90deg, #109195, #666666) border-box;
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.costings-card1,
+.costings-card3 {
+  margin-top: 40px;
+  border: 1px solid transparent;
+  background: linear-gradient(var(--bg-secondary), var(--bg-secondary)) padding-box,
+    linear-gradient(90deg, #109195, #666666) border-box;
+}
+
+.costings-card2 {
+  border: 1px solid transparent;
+  background: linear-gradient(var(--bg-secondary), var(--bg-secondary)) padding-box,
+    linear-gradient(90deg, #666666, #32F0BA) border-box;
+  margin-bottom: 40px;
+}
+
+.costings-card1 h2,
+.costings-card2 h2,
+.costings-card3 h2 {
+  font-size: 32px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  color: var(--text-primary);
+}
+
+.costings-card1 h3,
+.costings-card2 h3,
+.costings-card3 h3 {
+  font-size: 20px;
+  font-weight: 300;
+  font-family: "Montserrat", sans-serif;
+  color: var(--text-primary);
+  margin: 20px 0;
+}
+
+.cost-start-btn,
+.cost-start-btn1,
+.cost-switch-btn {
+  height: 40px;
+  width: 200px;
+  border-radius: 20px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.btn-ctnr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 40px;
+}
+
+.cost-start-btn1 {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+.cost-start-btn {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+.cost-switch-btn {
+  background-color: var(--accent-cyan);
+  color: var(--text-button);
+}
+
+.costings-card1 h4,
+.costings-card2 h4,
+.costings-card3 h4 {
+  font-size: 32px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  color: var(--text-primary);
+  margin-bottom: 30px;
+}
+
+.costings-card1 h4 span,
+.costings-card2 h4 span,
+.costings-card3 h4 span {
+  font-size: 20px;
+  font-weight: 300;
+  font-family: "Montserrat", sans-serif;
+  color: var(--text-primary);
+}
+
+.costings-card1 h3 strong,
+.costings-card2 h3 strong,
+.costings-card3 h3 strong {
+  font-weight: 600;
+}
+
+.costings-card1 p,
+.costings-card2 p,
+.costings-card3 p {
+  font-size: 14px;
+  font-weight: 300;
+  font-family: "Montserrat", sans-serif;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 1024px) {
+  .costings-section {
+    width: 90%;
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .costings-card-section {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .costings-card1,
+  .costings-card2,
+  .costings-card3 {
+    width: 45%;
+    height: auto;
+    margin-top: 40px;
+  }
+
+  .costings-div h1 {
+    font-size: 42px;
+    margin: 40px 0;
+  }
+
+  .costings-card1 h2,
+  .costings-card2 h2,
+  .costings-card3 h2 {
+    font-size: 28px;
+  }
+
+  .costings-card1 h3,
+  .costings-card2 h3,
+  .costings-card3 h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .costings-section {
+    width: 95%;
+    height: auto;
+  }
+
+  .costings-card-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .costings-card1,
+  .costings-card2,
+  .costings-card3 {
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .costings-div h1 {
+    font-size: 36px;
+    margin: 30px 0;
+  }
+
+  .costings-link {
+    width: 85%;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  .costings-card1 h2,
+  .costings-card2 h2,
+  .costings-card3 h2 {
+    font-size: 26px;
+  }
+
+  .costings-card1 h3,
+  .costings-card2 h3,
+  .costings-card3 h3 {
+    font-size: 16px;
+  }
+
+  .btn-ctnr {
+    flex-direction: column;
+    gap: 8px;
+    margin: 20px 0;
+  }
+
+  .cost-start-btn,
+  .cost-switch-btn {
+    width: 180px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .costings-section {
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 12px;
+    padding: 20px 0;
+  }
+
+  .costings-section h1 {
+    font-size: 28px;
+    margin: 20px 0;
+  }
+
+  .costings-card-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .costings-card1,
+  .costings-card2,
+  .costings-card3 {
+    width: 90%;
+    padding: 20px;
+    margin-top: 10px;
+  }
+
+  .costings-card1 h2,
+  .costings-card2 h2,
+  .costings-card3 h2 {
+    font-size: 22px;
+  }
+
+  .costings-card1 h3,
+  .costings-card2 h3,
+  .costings-card3 h3 {
+    font-size: 15px;
+  }
+
+  .costings-card1 p,
+  .costings-card2 p,
+  .costings-card3 p {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .costings-div h1 {
+    font-size: 28px;
+    margin: 20px 0;
+  }
+
+  .get-quote-btn {
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+
+  .btn-ctnr {
+    margin: 20px 0;
+  }
+
+  .cost-start-btn,
+  .cost-switch-btn {
+    width: 160px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,80 @@
+version: '3.9'
+
+services:
+  # Main application (Node.js + Python)
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cygnil-app
+    restart: always
+    env_file: .env
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./temp_uploads:/app/temp_uploads
+      - ./temp_downloads:/app/temp_downloads
+      - ./logs:/app/logs
+    depends_on:
+      - db
+    networks:
+      - cygnil-network
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:5000/api/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Database (PostgreSQL)
+  db:
+    image: postgres:15-alpine
+    container_name: cygnil-db
+    restart: always
+    environment:
+      POSTGRES_USER: ${PGUSER}
+      POSTGRES_PASSWORD: ${PGPASSWORD}
+      POSTGRES_DB: ${PGDATABASE}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - cygnil-network
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U ${PGUSER} -d ${PGDATABASE}" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Web server (NGINX with SSL)
+  nginx:
+    image: nginx:alpine
+    container_name: cygnil-nginx
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - app
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./nginx/certs:/etc/nginx/certs:ro
+      - ./public:/var/www/html:ro
+    networks:
+      - cygnil-network
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "https://localhost/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+networks:
+  cygnil-network:
+    driver: bridge
+
+volumes:
+  postgres-data:

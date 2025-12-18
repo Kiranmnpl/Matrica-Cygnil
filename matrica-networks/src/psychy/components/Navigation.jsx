@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import './Navigation.css';
-import psychy from '../../assets/psychy.png'
+import psychy from '../../matrica-network-site/assets/psychy.png'
 
 
 const Navigation = () => {

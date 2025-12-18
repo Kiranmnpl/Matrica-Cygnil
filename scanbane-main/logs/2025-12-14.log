@@ -1,0 +1,9 @@
+{"timestamp":"2025-12-14T13:01:02.325Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-14T13:01:02.326Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-14T13:01:02.333Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-14T13:03:29.269Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-14T13:03:29.271Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-14T13:03:29.288Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-14T13:05:10.387Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-14T13:05:10.389Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-14T13:05:10.389Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}

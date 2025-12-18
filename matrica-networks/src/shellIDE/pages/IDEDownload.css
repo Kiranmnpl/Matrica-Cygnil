@@ -1,0 +1,888 @@
+
+.IDE-download-page {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: #f2f5f7;
+  padding-top: 120px;
+}
+
+.IDE-download-header {
+  /* padding: 2rem 1.4rem; */
+  text-align: center;
+  /* background: #292828 */
+}
+
+.IDE-download-header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-download-header h1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #f2f5f7;
+  letter-spacing: -1px;
+}
+
+.IDE-download-header p {
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.8;
+  color: #f2f5f7;
+  font-weight: 300;
+  margin-bottom: 2.5rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.IDE-version-info {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.4rem;
+  background-color: rgba(55, 58, 61, 0.397);
+  border-radius: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.IDE-latest-version {
+  color: #b6fdff;
+  font-weight: 600;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+}
+
+.IDE-release-date {
+  color: #f2f5f7;
+font-weight: 600;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+}
+
+.IDE-download-platforms {
+  padding: 1.5rem;
+}
+
+.IDE-platforms-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-platform-section {
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.IDE-platform-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.IDE-mac-section {
+  border-top: 3px solid #b6fdff;
+}
+
+.IDE-windows-section {
+  border-top: 3px solid #b6fdff;
+}
+
+.IDE-platform-section h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #f2f5f7;
+}
+
+.IDE-platform-subtitle {
+  color: #f2f5f7;
+  font-weight: 300;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  margin-bottom: 1.5rem;
+}
+
+.IDE-download-buttons {
+  margin-bottom: 1.5rem;
+}
+
+.IDE-download-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: #b6fdff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.IDE-download-btn:hover {
+  background-color: rgba(55, 58, 61, 0.397);
+  border: 2px solid #b6fdff;
+  color: #f2f5f7;
+  transform: translateY(-2px);
+}
+
+.IDE-download-hash {
+  font-size: 14px;
+  color: #a3a3a3;
+  word-break: break-all;
+  margin-top: 0.75rem;
+  font-family: 'Courier New', monospace;
+}
+
+.IDE-system-requirements {
+  padding: 1.5rem;
+}
+
+.IDE-requirements-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-requirements-container h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #f2f5f7;
+}
+
+.IDE-requirements-grid {
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.IDE-requirement-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+
+.IDE-requirement-item:last-child {
+  margin-bottom: 0;
+}
+
+.IDE-requirement-label {
+  color: #b6fdff;
+  font-weight: 600;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+  /* min-width: 150px; */
+  flex-shrink: 0;
+}
+
+.IDE-requirement-value {
+  color: #f2f5f7;
+  font-weight: 300;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+}
+
+.IDE-installation-guides {
+  padding: 1.5rem;
+}
+
+.IDE-guides-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-guide-section {
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.IDE-guide-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.IDE-guide-section h2 {
+  font-size: 28px;
+    font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #f2f5f7;
+}
+
+.IDE-installation-steps{
+  list-style: none;
+  padding: 0;
+}
+
+.IDE-installation-steps li {
+  color: #f2f5f7;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.IDE-first-launch {
+  padding: 1.5rem;
+}
+
+.IDE-first-launch-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+}
+
+.IDE-first-launch-container h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #f2f5f7;
+}
+
+.IDE-setup-steps {
+  list-style: none;
+  padding: 0;
+}
+
+.IDE-setup-steps li {
+  color: #f2f5f7;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  margin-bottom: 1.25rem;
+  line-height: 1.7;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.IDE-troubleshooting {
+  padding: 1.5rem;
+}
+
+.IDE-troubleshooting-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+}
+
+.IDE-troubleshooting-container h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #f2f5f7;
+}
+
+.IDE-troubleshooting-intro {
+  color: #f2f5f7;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.IDE-troubleshooting-steps {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.IDE-troubleshooting-steps li {
+  color: #f2f5f7;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.IDE-troubleshooting-footer {
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.IDE-troubleshooting-footer p {
+   color: #f2f5f7;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+}
+
+.IDE-help-link {
+  color: #b6fdff;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.IDE-help-link:hover {
+  color: #b6fdff;
+}
+
+@media (max-width: 768px) {
+  .IDE-download-header h1 {
+    font-size: 32px;
+  }
+
+  .IDE-download-header p {
+    font-size: 18px;
+  }
+
+  .IDE-version-info {
+    flex-direction: column;
+    gap: 1rem;
+  }
+.IDE-latest-version {
+    font-size: 16px;
+  }
+.IDE-release-date {
+    font-size: 16px;
+  } 
+  .IDE-platform-section h2 {
+  font-size: 24px;
+  }
+  .IDE-platform-subtitle {
+      font-size: 16px;
+  }
+  .IDE-download-btn {
+    font-size: 14px;
+  }
+  .IDE-download-hash {
+  font-size: 10px;
+  }
+  .IDE-platforms-container {
+    grid-template-columns: 1fr;
+  }
+.IDE-requirements-container h2 {
+  font-size: 24px;
+}
+.IDE-requirement-label {
+  font-size: 16px;
+}
+
+.IDE-requirement-value {
+  font-size: 16px;
+}
+  .IDE-guides-container {
+    grid-template-columns: 1fr;
+  }
+.IDE-guide-section h2 {
+  font-size: 24px;
+}
+.IDE-installation-steps li {
+  font-size: 13px;
+}
+  .IDE-installation-steps li,
+  .IDE-setup-steps li,
+  .IDE-troubleshooting-steps li {
+    font-size: 0.9rem;
+  }
+  .IDE-first-launch-container h2 {
+  font-size: 24x;
+  }
+  .IDE-setup-steps li {
+  font-size: 13px;
+  }
+.IDE-troubleshooting-container h2 {
+  font-size: 24px;
+}
+.IDE-troubleshooting-intro {
+  color: #f2f5f7;
+.IDE-download-page {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: #f2f5f7;
+  padding-top: 120px;
+}
+
+.IDE-download-header {
+  /* padding: 2rem 1.4rem; */
+  text-align: center;
+  /* background: #292828 */
+}
+
+.IDE-download-header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-download-header h1 {
+  font-size: 48px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #f2f5f7;
+  letter-spacing: -1px;
+}
+
+.IDE-download-header p {
+  font-size: 22px;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.8;
+  color: #f2f5f7;
+  font-weight: 300;
+  margin-bottom: 2.5rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.IDE-version-info {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.4rem;
+  background-color: rgba(55, 58, 61, 0.397);
+  border-radius: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.IDE-latest-version {
+  color: #b6fdff;
+  font-weight: 600;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+}
+
+.IDE-release-date {
+  color: #f2f5f7;
+font-weight: 600;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+}
+
+.IDE-download-platforms {
+  padding: 1.5rem;
+}
+
+.IDE-platforms-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-platform-section {
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.IDE-platform-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.IDE-mac-section {
+  border-top: 3px solid #b6fdff;
+}
+
+.IDE-windows-section {
+  border-top: 3px solid #b6fdff;
+}
+
+.IDE-platform-section h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #f2f5f7;
+}
+
+.IDE-platform-subtitle {
+  color: #f2f5f7;
+  font-weight: 300;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  margin-bottom: 1.5rem;
+}
+
+.IDE-download-buttons {
+  margin-bottom: 1.5rem;
+}
+
+.IDE-download-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: #b6fdff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.IDE-download-btn:hover {
+  background-color: rgba(55, 58, 61, 0.397);
+  border: 2px solid #b6fdff;
+  color: #f2f5f7;
+  transform: translateY(-2px);
+}
+
+.IDE-download-hash {
+  font-size: 14px;
+  color: #a3a3a3;
+  word-break: break-all;
+  margin-top: 0.75rem;
+  font-family: 'Courier New', monospace;
+}
+
+.IDE-system-requirements {
+  padding: 1.5rem;
+}
+
+.IDE-requirements-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-requirements-container h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #f2f5f7;
+}
+
+.IDE-requirements-grid {
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.IDE-requirement-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+
+.IDE-requirement-item:last-child {
+  margin-bottom: 0;
+}
+
+.IDE-requirement-label {
+  color: #b6fdff;
+  font-weight: 600;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+  /* min-width: 150px; */
+  flex-shrink: 0;
+}
+
+.IDE-requirement-value {
+  color: #f2f5f7;
+  font-weight: 300;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+}
+
+.IDE-installation-guides {
+  padding: 1.5rem;
+}
+
+.IDE-guides-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.IDE-guide-section {
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.IDE-guide-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.IDE-guide-section h2 {
+  font-size: 28px;
+    font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #f2f5f7;
+}
+
+.IDE-installation-steps{
+  list-style: none;
+  padding: 0;
+}
+
+.IDE-installation-steps li {
+  color: #f2f5f7;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.IDE-first-launch {
+  padding: 1.5rem;
+}
+
+.IDE-first-launch-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+}
+
+.IDE-first-launch-container h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #f2f5f7;
+}
+
+.IDE-setup-steps {
+  list-style: none;
+  padding: 0;
+}
+
+.IDE-setup-steps li {
+  color: #f2f5f7;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  margin-bottom: 1.25rem;
+  line-height: 1.7;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.IDE-troubleshooting {
+  padding: 1.5rem;
+}
+
+.IDE-troubleshooting-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: rgba(55, 58, 61, 0.397);
+  padding: 2.5rem;
+  border-radius: 12px;
+}
+
+.IDE-troubleshooting-container h2 {
+  font-size: 28px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #f2f5f7;
+}
+
+.IDE-troubleshooting-intro {
+  color: #f2f5f7;
+  font-size: 20px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.IDE-troubleshooting-steps {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.IDE-troubleshooting-steps li {
+  color: #f2f5f7;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.IDE-troubleshooting-footer {
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.IDE-troubleshooting-footer p {
+   color: #f2f5f7;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+}
+
+.IDE-help-link {
+  color: #b6fdff;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.IDE-help-link:hover {
+  color: #b6fdff;
+}
+
+@media (max-width: 768px) {
+  .IDE-download-header h1 {
+    font-size: 32px;
+  }
+
+  .IDE-download-header p {
+    font-size: 18px;
+  }
+
+  .IDE-version-info {
+    flex-direction: column;
+    gap: 1rem;
+  }
+.IDE-latest-version {
+    font-size: 16px;
+  }
+.IDE-release-date {
+    font-size: 16px;
+  } 
+  .IDE-platform-section h2 {
+  font-size: 24px;
+  }
+  .IDE-platform-subtitle {
+      font-size: 16px;
+  }
+  .IDE-download-btn {
+    font-size: 14px;
+  }
+  .IDE-download-hash {
+  font-size: 10px;
+  }
+  .IDE-platforms-container {
+    grid-template-columns: 1fr;
+  }
+.IDE-requirements-container h2 {
+  font-size: 24px;
+}
+.IDE-requirement-label {
+  font-size: 16px;
+}
+
+.IDE-requirement-value {
+  font-size: 16px;
+}
+  .IDE-guides-container {
+    grid-template-columns: 1fr;
+  }
+.IDE-guide-section h2 {
+  font-size: 24px;
+}
+.IDE-installation-steps li {
+  font-size: 13px;
+}
+  .IDE-installation-steps li,
+  .IDE-setup-steps li,
+  .IDE-troubleshooting-steps li {
+    font-size: 0.9rem;
+  }
+  .IDE-first-launch-container h2 {
+  font-size: 24x;
+  }
+  .IDE-setup-steps li {
+  font-size: 13px;
+  }
+.IDE-troubleshooting-container h2 {
+  font-size: 24px;
+}
+.IDE-troubleshooting-intro {
+  color: #f2f5f7;
+  font-size: 16px;
+}
+.IDE-troubleshooting-steps li {
+    font-size: 13px;
+}
+.IDE-troubleshooting-footer p {
+    font-size: 16px;
+}
+
+.IDE-help-link {
+    font-size: 16px;
+}
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .IDE-platforms-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+  font-size: 16px;
+}
+.IDE-troubleshooting-steps li {
+    font-size: 13px;
+}
+.IDE-troubleshooting-footer p {
+    font-size: 16px;
+}
+
+.IDE-help-link {
+    font-size: 16px;
+}
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .IDE-platforms-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

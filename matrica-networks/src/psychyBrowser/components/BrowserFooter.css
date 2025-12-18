@@ -1,0 +1,153 @@
+.browser-footer {
+  background: #1a1a1a;
+  color: #f2f5f7;
+  /* border-top: 1px solid #222; */
+}
+
+.browser-footer-main {
+  padding: 80px 40px 60px;
+}
+
+.browser-footer-container {
+  max-width: 85%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* gap: 120px; */
+
+}
+
+.browser-footer-logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  min-width: 150px;
+
+}
+
+.browser-footer-logo {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.browser-footer-logo-icon {
+  font-size: 56px;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.browser-footer-logo-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #f2f5f7;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+}
+
+.browser-footer-links-wrapper {
+  display: flex;
+  gap: 100px;
+  /* width: 80%; */
+  /* flex: 1; */
+}
+
+.browser-footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.browser-footer-column h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #f2f5f7;
+  font-family: "Roboto";
+  margin: 0;
+}
+
+.browser-footer-column a {
+  color: #9b9b9b;
+  font-family: "Roboto";
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  line-height: 1.6;
+}
+
+.browser-footer-column a:hover {
+ text-decoration: underline ;
+}
+
+.browser-footer-bottom {
+  width: 85%;
+  margin: 0 auto;
+  padding: 40px;
+  border-top: 1px solid #3f3f3f;
+  text-align: left;
+}
+
+.browser-footer-bottom p {
+  color: #9b9b9b;
+  font-size: 16px;
+  font-family: "Roboto";
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .browser-footer-container {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .browser-footer-links-wrapper {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .browser-footer-main {
+    padding: 60px 20px 40px;
+  }
+
+  .browser-footer-links-wrapper {
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+  }
+
+  .browser-footer-column {
+    align-items: center;
+    text-align: center;
+  }
+
+  .browser-footer-bottom {
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .browser-footer-logo-section {
+    width: 100%;
+  }
+  .browser-footer-logo-text {
+    font-size: 20px;
+  }
+.browser-footer-column h3 {
+  font-size: 16px;
+}
+.browser-footer-column a {
+  font-size: 14px;
+}
+.browser-footer-bottom p {
+  font-size: 14px;
+}
+}

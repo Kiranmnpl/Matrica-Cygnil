@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+.policy-body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+  color: #1a1a1a;
+  background: linear-gradient(145deg, #e6f0fa 0%, #c3dafe 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cookie-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  flex: 1;
+}
+
+/* ---------- NAV ---------- */
+.cookie-nav {
+  text-align: center;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cookie-nav a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.cookie-nav a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+/* ---------- HEADER ---------- */
+.cookie-header {
+  text-align: center;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.cookie-header h1 {
+  font-size: 3em;
+  color: #1e40af;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.cookie-header p {
+  font-size: 1.1em;
+  color: #334155;
+  margin: 6px 0;
+}
+
+/* ---------- SECTION ---------- */
+.cookie-section {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cookie-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Section titles + arrow */
+.cookie-section h2 {
+  font-size: 1.9em;
+  color: #1e40af;
+  margin-bottom: 15px;
+  font-weight: 600;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+  position: relative;
+}
+
+/* ▼ arrow indicator */
+.cookie-section h2::after {
+  content: '▼';
+  font-size: 0.8em;
+  transition: transform 0.3s ease;
+  margin-left: 8px;
+}
+
+/* Rotate arrow when collapsed */
+.cookie-section.collapsed h2::after {
+  transform: rotate(180deg);
+}
+
+.cookie-section .content {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  max-height: 1000px;
+  opacity: 1;
+  overflow: hidden;
+}
+
+.cookie-section.collapsed .content {
+  max-height: 0;
+  opacity: 0;
+}
+
+.cookie-section p,
+.cookie-section ul {
+  margin-bottom: 15px;
+}
+
+.cookie-section ul {
+  padding-left: 25px;
+}
+
+.cookie-section li {
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+.cookie-section p,
+.cookie-section li {
+  font-size: 1em;
+  color: #334155;
+}
+
+/* ---------- HIGHLIGHT ---------- */
+.cookie-highlight {
+  background: #fefce8;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin: 15px 0;
+  font-family: monospace;
+  font-size: 1.05em;
+  color: #92400e;
+  border-left: 4px solid #f59e0b;
+}
+
+/* ---------- FOOTER ---------- */
+.cookie-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-size: 0.9em;
+  color: #334155;
+}
+
+/* ---------- ANIMATION ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 600px) {
+  .cookie-header h1 {
+    font-size: 2.2em;
+  }
+  .cookie-section h2 {
+    font-size: 1.6em;
+  }
+  .cookie-section p,
+  .cookie-section li {
+    font-size: 0.9em;
+  }
+}

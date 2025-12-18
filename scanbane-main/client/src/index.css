@@ -1,0 +1,292 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --color-primary: hsl(221.2, 83.2%, 53.3%);
+    --color-primary-rgb: 59, 130, 246;
+
+    --secondary: 142.1 76.2% 36.3%;
+    --secondary-foreground: 355.7 100% 97.3%;
+    --color-secondary: hsl(142.1, 76.2%, 36.3%);
+    --color-secondary-rgb: 34, 197, 94;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --shadow-rgb: 0, 0, 0;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 221.2 83.2% 53.3%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 217.2 32.6% 17.5%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217.2 32.6% 17.5%;
+    --sidebar-ring: 224.3 76.3% 48%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --color-primary: hsl(217.2, 91.2%, 59.8%);
+    --color-primary-rgb: 96, 165, 250;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --color-secondary: hsl(142.1, 76.2%, 36.3%);
+    --color-secondary-rgb: 34, 197, 94;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 48%;
+    --shadow-rgb: 255, 255, 255;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-gray-50 text-foreground;
+  }
+}
+
+/* Animation utilities */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* Custom scrollbar styles */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Progress bar animations */
+@keyframes scanner-progress {
+  0% {
+    transform: translateX(-10%);
+    background-position: 0% 50%;
+  }
+  50% {
+    transform: translateX(100%);
+    background-position: 100% 50%;
+  }
+  100% {
+    transform: translateX(-10%); 
+    background-position: 0% 50%;
+  }
+}
+
+.scanner-progress-red {
+  animation: scanner-progress 4s infinite;
+  background-size: 200% 100%;
+  border-radius: inherit;
+  background-image: linear-gradient(90deg, rgba(239, 68, 68, 0.7) 0%, rgb(239, 68, 68) 50%, rgba(239, 68, 68, 0.7) 100%);
+}
+
+.scanner-progress-green {
+  animation: scanner-progress 4.5s infinite;
+  background-size: 200% 100%;
+  border-radius: inherit;
+  background-image: linear-gradient(90deg, rgba(34, 197, 94, 0.7) 0%, rgb(34, 197, 94) 50%, rgba(34, 197, 94, 0.7) 100%);
+}
+
+.scanner-progress-blue {
+  animation: scanner-progress 5s infinite;
+  background-size: 200% 100%;
+  border-radius: inherit;
+  background-image: linear-gradient(90deg, rgba(59, 130, 246, 0.7) 0%, rgb(59, 130, 246) 50%, rgba(59, 130, 246, 0.7) 100%);
+}
+
+.scanner-progress-yellow {
+  animation: scanner-progress 5.5s infinite;
+  background-size: 200% 100%;
+  border-radius: inherit;
+  background-image: linear-gradient(90deg, rgba(234, 179, 8, 0.7) 0%, rgb(234, 179, 8) 50%, rgba(234, 179, 8, 0.7) 100%);
+}
+
+.scanner-progress-gray {
+  animation: scanner-progress 6s infinite;
+  background-size: 200% 100%;
+  border-radius: inherit;
+  background-image: linear-gradient(90deg, rgba(75, 85, 99, 0.7) 0%, rgb(75, 85, 99) 50%, rgba(75, 85, 99, 0.7) 100%);
+}
+
+.dark .scanner-progress-gray {
+  animation: scanner-progress 6s infinite;
+  background-size: 200% 100%;
+  border-radius: inherit;
+  background-image: linear-gradient(90deg, rgba(229, 231, 235, 0.7) 0%, rgb(229, 231, 235) 50%, rgba(229, 231, 235, 0.7) 100%);
+}
+
+/* Cross-Platform Responsive Styles */
+
+/* Platform-specific adjustments */
+.platform-ios {
+  /* iOS specific styles */
+  --platform-padding: 16px;
+  --platform-radius: 10px;
+  --platform-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --platform-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.platform-android {
+  /* Android specific styles */
+  --platform-padding: 12px;
+  --platform-radius: 4px;
+  --platform-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+  --platform-transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.platform-windows {
+  /* Windows specific styles */
+  --platform-padding: 14px;
+  --platform-radius: 2px;
+  --platform-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+  --platform-transition: all 0.1s ease;
+}
+
+.platform-macos {
+  /* macOS specific styles */
+  --platform-padding: 16px;
+  --platform-radius: 6px;
+  --platform-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+  --platform-transition: all 0.2s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.platform-ipados {
+  /* iPadOS specific styles */
+  --platform-padding: 18px;
+  --platform-radius: 8px;
+  --platform-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --platform-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Device type responsive adjustments */
+.device-mobile {
+  --device-spacing: 16px;
+  --device-font-size: 15px;
+  --device-icon-size: 22px;
+  --device-header-height: 56px;
+}
+
+.device-tablet {
+  --device-spacing: 24px;
+  --device-font-size: 16px;
+  --device-icon-size: 24px;
+  --device-header-height: 64px;
+}
+
+.device-desktop {
+  --device-spacing: 32px;
+  --device-font-size: 16px;
+  --device-icon-size: 24px;
+  --device-header-height: 72px;
+}
+
+/* Platform-adaptive components */
+.platform-button {
+  padding: var(--platform-padding);
+  border-radius: var(--platform-radius);
+  box-shadow: var(--platform-shadow);
+  transition: var(--platform-transition);
+}
+
+.platform-card {
+  border-radius: var(--platform-radius);
+  box-shadow: var(--platform-shadow);
+  padding: var(--device-spacing);
+  margin-bottom: var(--device-spacing);
+}
+
+.platform-header {
+  height: var(--device-header-height);
+  padding: 0 var(--device-spacing);
+}
+
+.platform-icon {
+  width: var(--device-icon-size);
+  height: var(--device-icon-size);
+}
+
+/* Touch-specific adjustments */
+.is-mobile button, .is-tablet button {
+  min-height: 48px; /* Larger touch targets for mobile/tablet */
+}
+
+.is-mobile input, .is-tablet input {
+  font-size: 16px; /* Prevent zoom on input focus */
+  padding: 12px; /* Larger touch area */
+}
+
+/* Desktop-specific adjustments */
+.is-desktop .hover-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+}

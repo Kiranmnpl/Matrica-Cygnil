@@ -1,0 +1,3 @@
+{"timestamp":"2025-12-18T09:17:23.675Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-18T09:17:23.677Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-18T09:17:23.679Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}

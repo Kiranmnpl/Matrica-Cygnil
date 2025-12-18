@@ -1,0 +1,69 @@
+{"timestamp":"2025-12-16T09:04:20.123Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:04:20.126Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:04:20.126Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:04:42.917Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:04:42.918Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:04:42.929Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:07:17.249Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:07:17.250Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:07:17.256Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:07:44.307Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:07:44.308Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:07:44.309Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:30:15.539Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:30:15.540Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:30:15.551Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:31:00.356Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:31:00.356Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:31:00.368Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:33:19.443Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:33:19.444Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:33:19.455Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:34:58.508Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:34:58.509Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:34:58.510Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T09:35:29.465Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T09:35:29.466Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T09:35:29.468Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T11:40:34.731Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T11:40:34.732Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T11:40:34.733Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T12:09:19.679Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T12:09:19.681Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T12:09:19.686Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T13:36:55.974Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T13:36:55.975Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T13:36:55.976Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T13:38:38.164Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T13:38:38.165Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T13:38:38.166Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T13:40:32.660Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T13:40:32.661Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T13:40:32.662Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T13:53:42.003Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T13:53:42.004Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T13:53:42.006Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T13:56:56.934Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T13:56:56.935Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T13:56:56.936Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T14:00:10.750Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T14:00:10.751Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T14:00:10.752Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T14:06:32.396Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T14:06:32.397Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T14:06:32.398Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T14:20:48.258Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T14:20:48.259Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T14:20:48.260Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T14:23:10.987Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T14:23:10.988Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T14:23:10.989Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T14:26:34.778Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T14:26:34.778Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T14:26:34.780Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T14:30:03.815Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T14:30:03.816Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T14:30:03.817Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}
+{"timestamp":"2025-12-16T14:40:27.856Z","level":"DEBUG","message":"Log directory initialized","component":"gdprLogger"}
+{"timestamp":"2025-12-16T14:40:27.857Z","level":"INFO","message":"Secure download directory initialized","component":"secureDownloadManager"}
+{"timestamp":"2025-12-16T14:40:27.858Z","level":"INFO","message":"Media interceptor sandbox initialized","component":"mediaInterceptor"}

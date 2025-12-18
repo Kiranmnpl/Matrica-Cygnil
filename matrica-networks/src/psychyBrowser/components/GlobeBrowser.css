@@ -1,0 +1,9 @@
+.globe-root{position:relative;width:100%;height:130vh;min-height:100vh;overflow:hidden;background:#000000;} 
+.globe-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.globe-container{position:relative;display:flex;align-items:center;justify-content:center;height:100vh;z-index:1}
+.globe-svg{width:560px;height:560px;}
+#map1,#map2{transform-origin:center;}
+
+@media (max-width:768px){
+  .globe-svg{width:420px;height:420px}
+}
